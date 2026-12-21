@@ -40,17 +40,30 @@ export const GROUND = {
 export const PLAYER = {
   /** Where the corgi sits horizontally, as a fraction of viewport width. */
   screenXRatio: 1 / 3,
-  spriteScale: 1.4,
+  /** ~150px tall on a 720px-high viewport — big enough to read clearly,
+   * not so big it dwarfs obstacles and the running surface. */
+  spriteScale: 0.85,
   /** Collision body size in source pixels (before spriteScale), independent
    * from the sprite frame size, tuned to be smaller & more forgiving than
-   * the visual art. The sprite uses origin (0.5, 1) (feet at `this.y`), so
-   * bodyOffsetY + bodyHeight is kept close to the 181px frame height —
-   * otherwise the body's floor and the sprite's drawn feet drift apart and
-   * the corgi visually sinks into (or hovers above) the ground. */
+   * the visual art. The sprite uses origin (0.5, 1) (feet at `this.y`) and
+   * every frame's content is pre-aligned flush with the frame's bottom edge
+   * (see ASSET_PATHS.corgi), so bodyOffsetY + bodyHeight stays close to the
+   * 181px frame height — otherwise the body's floor and the sprite's drawn
+   * feet drift apart and the corgi visually sinks into (or hovers above)
+   * the ground. */
   bodyWidth: 92,
   bodyHeight: 90,
   bodyOffsetX: 45,
-  bodyOffsetY: 88,
+  bodyOffsetY: 86,
+};
+
+export const OBSTACLE = {
+  /** Applied to the native 46x44 (rock) / 64x34 (log) placeholder art so
+   * obstacles read as solid, clearly-visible ground hazards next to the
+   * corgi rather than pebble-sized clutter. Comfortably under the jump
+   * apex height (~138px, see utils/jumpMath) so every obstacle stays
+   * clearable. */
+  scale: 2.0,
 };
 
 export const SCROLL = {

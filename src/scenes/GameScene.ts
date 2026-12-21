@@ -34,6 +34,8 @@ export class GameScene extends Phaser.Scene {
 
   private sparkEmitter!: Phaser.GameObjects.Particles.ParticleEmitter;
   private dustEmitter!: Phaser.GameObjects.Particles.ParticleEmitter;
+  private impactEmitter!: Phaser.GameObjects.Particles.ParticleEmitter;
+  private hitFlash!: Phaser.GameObjects.Rectangle;
 
   private groundY = 0;
   private mangoCount = 0;
@@ -100,6 +102,25 @@ export class GameScene extends Phaser.Scene {
         emitting: false,
       })
       .setDepth(9);
+
+    this.impactEmitter = this.add
+      .particles(0, 0, IMAGE_KEYS.particleDust, {
+        lifespan: 550,
+        speed: { min: 140, max: 340 },
+        scale: { start: 1.6, end: 0 },
+        alpha: { start: 1, end: 0 },
+        gravityY: 500,
+        tint: 0xff6a3d,
+        emitting: false,
+      })
+      .setDepth(52);
+
+    this.hitFlash = this.add
+      .rectangle(0, 0, this.scale.width, this.scale.height, 0xff2d2d, 1)
+      .setOrigin(0, 0)
+      .setAlpha(0)
+      .setDepth(300)
+      .setScrollFactor(0);
 
     this.hud = new Hud(
       this,
@@ -171,6 +192,7 @@ export class GameScene extends Phaser.Scene {
     (this.groundCollider.body as Phaser.Physics.Arcade.StaticBody).updateFromGameObject();
 
     this.hintText?.setPosition(width / 2, height * 0.3);
+    this.hitFlash.setSize(width, height);
   }
 
   private hideHint(): void {
@@ -228,13 +250,15 @@ export class GameScene extends Phaser.Scene {
     this.runEnded = true;
 
     this.corgi.playHit();
-    this.cameras.main.shake(180, 0.006);
+    this.cameras.main.shake(280, 0.018);
+    this.impactEmitter.explode(18, this.corgi.x, this.corgi.y - 60);
+    this.flashHit();
     this.audio.playSfx('gameOver', 0.8);
 
     const distanceMeters = this.difficulty.getDistanceMeters();
     const { newBestDistance } = SaveSystem.recordRun(distanceMeters, this.mangoCount);
 
-    this.time.delayedCall(480, () => {
+    this.time.delayedCall(650, () => {
       const data: GameOverData = {
         mangoes: this.mangoCount,
         distanceMeters,
@@ -244,6 +268,35 @@ export class GameScene extends Phaser.Scene {
       this.scene.pause('Game');
       this.scene.launch('GameOver', data);
     });
+  }
+
+  /** Red screen flash + a few rapid corgi tint-flickers, so a collision
+   * reads clearly even at a glance. */
+  private flashHit(): void {
+    this.hitFlash.setAlpha(0.5);
+    this.tweens.add({
+      targets: this.hitFlash,
+      alpha: 0,
+      duration: 350,
+      ease: 'Cubic.easeOut',
+    });
+
+    this.corgi.setTintFill(0xffffff);
+    let flickers = 0;
+    const flicker = () => {
+      flickers += 1;
+      if (flickers > 5) {
+        this.corgi.clearTint();
+        return;
+      }
+      if (flickers % 2 === 0) {
+        this.corgi.setTintFill(0xffffff);
+      } else {
+        this.corgi.clearTint();
+      }
+      this.time.delayedCall(60, flicker);
+    };
+    this.time.delayedCall(60, flicker);
   }
 
   private togglePause(): void {

@@ -6,6 +6,21 @@
  * frame indices below were chosen by visually auditing each row and picking
  * the poses that best match each animation state. If a redrawn, purpose-built
  * sheet is dropped in later, only this file needs to change.
+ *
+ * `corgi-spritesheet-aligned.png` is a processed copy of the original art
+ * (see scripts in repo history / README) with every used frame's content
+ * shifted so its lowest opaque pixel sits flush with the frame's bottom
+ * edge. The original sheet's transparent padding below the dog varies
+ * wildly frame-to-frame (idle: a fairly consistent ~25px; some run-cycle
+ * "leap" frames: up to ~65px) — with a single fixed origin that makes the
+ * corgi appear to float by a different amount on nearly every frame. A
+ * per-frame custom pivot was tried instead of touching the art, but Arcade
+ * Physics' Body re-derives world position from the sprite's current
+ * display origin on every single step (see Body.preUpdate ->
+ * updateFromGameObject in Phaser's source), so a pivot that changes with
+ * the animation frame feeds back into the simulated position itself and
+ * breaks grounding — not just a rendering concern. Fixing the asset once,
+ * offline, keeps the origin constant and sidesteps that entirely.
  */
 
 export const IMAGE_KEYS = {
@@ -25,7 +40,7 @@ export const IMAGE_KEYS = {
 } as const;
 
 export const ASSET_PATHS = {
-  corgi: 'assets/characters/corgi-spritesheet.png',
+  corgi: 'assets/characters/corgi-spritesheet-aligned.png',
   distantLandscape: 'assets/backgrounds/mango-forest-morning-horizon.png',
   middleForest: 'assets/backgrounds/seamless-mango-forest-pixel-art-layer.png',
   foregroundVegetation: 'assets/backgrounds/tropical-mango-undergrowth-pixel-strip.png',
@@ -44,7 +59,7 @@ export const AUDIO_KEYS = {
 /** Optional audio files. Missing files fail loading gracefully (see
  * PreloadScene) and AudioSystem simply stays silent for that key. */
 export const AUDIO_PATHS: Partial<Record<keyof typeof AUDIO_KEYS, string>> = {
-  music: 'assets/audio/music.mp3',
+  music: 'assets/audio/mango-forest-soundtrack.mp3',
   ambient: 'assets/audio/ambient-forest.mp3',
   jump: 'assets/audio/jump.mp3',
   land: 'assets/audio/land.mp3',

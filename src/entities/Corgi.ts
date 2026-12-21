@@ -26,14 +26,20 @@ export class Corgi extends Phaser.Physics.Arcade.Sprite {
   private hit = false;
 
   constructor(scene: Phaser.Scene, x: number, y: number) {
+    Corgi.ensureAnimations(scene);
+
     super(scene, x, y, IMAGE_KEYS.corgi, CORGI_ANIMATIONS.idle.frames[0]);
     scene.add.existing(this);
     scene.physics.add.existing(this);
 
-    Corgi.ensureAnimations(scene);
-
-    this.setScale(PLAYER.spriteScale);
+    // The art is pre-processed (see AssetConfig's comment on ASSET_PATHS.corgi)
+    // so every frame's feet sit flush with the bottom edge — a single fixed
+    // origin is correct here (per-frame custom pivots were tried instead of
+    // touching the art, but Arcade Physics resyncs body position from the
+    // sprite's current display origin every step, so a pivot that changes
+    // with the animation frame fed back into the simulated position itself).
     this.setOrigin(0.5, 1);
+    this.setScale(PLAYER.spriteScale);
     this.setDepth(10);
 
     const body = this.body as Phaser.Physics.Arcade.Body;

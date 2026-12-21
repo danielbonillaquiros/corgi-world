@@ -49,7 +49,7 @@ register — see `PHYSICS` in `src/config/GameConfig.ts`.
 ```text
 corgi-world/
 ├── public/assets/
-│   ├── characters/corgi-spritesheet.png         # 8x6 grid, 181x181/frame
+│   ├── characters/corgi-spritesheet-aligned.png # 8x6 grid, 181x181/frame (see below)
 │   ├── backgrounds/*.png                        # 3 parallax layers
 │   ├── collectibles/mango-sprite-sheet.png       # 8x1 grid, 32x32/frame
 │   ├── terrain/ · effects/ · audio/ · ui/        # reserved for future assets
@@ -120,6 +120,15 @@ than its visual sprite and independently configured (`PLAYER.bodyWidth/Height/Of
 for the corgi, a fixed inset for obstacles, 70% for mangoes) so collisions
 feel forgiving rather than pixel-exact.
 
+**Relative scale.** `PLAYER.spriteScale` (0.85) and `OBSTACLE.scale` (2.0)
+are tuned together so the corgi reads as a clear, grounded character (~150px
+tall on a 720px-high viewport) without dwarfing the obstacles it jumps —
+the placeholder obstacle art is quite small natively (46×44 / 64×34px), so
+it's scaled up independently rather than matched 1:1 to the corgi's scale.
+`SpawnSystem`'s fairness math always reads obstacles' actual `displayWidth`
+(the scaled, on-screen footprint), not the source texture size, so gap
+calculations stay correct regardless of either scale factor.
+
 **Procedural generation & fairness.** `SpawnSystem` keeps a "frontier"
 ahead of the player and generates patterns (obstacle / mango formation /
 decoration / empty gap) until that frontier is filled, rather than
@@ -174,7 +183,7 @@ use, not assumed):
 
 | Asset                 | File                                                     | Layout                                         |
 | --------------------- | -------------------------------------------------------- | ---------------------------------------------- |
-| Corgi                 | `characters/corgi-spritesheet.png`                       | 1448×1086, 8×6 grid, 181×181/frame, true alpha |
+| Corgi                 | `characters/corgi-spritesheet-aligned.png`               | 1448×1086, 8×6 grid, 181×181/frame, true alpha |
 | Mango collectible     | `collectibles/mango-sprite-sheet.png`                    | 256×32, 8×1 grid, 32×32/frame, true alpha      |
 | Distant landscape     | `backgrounds/mango-forest-morning-horizon.png`           | 2172×724, opaque                               |
 | Middle mango forest   | `backgrounds/seamless-mango-forest-pixel-art-layer.png`  | 2172×724, alpha                                |
@@ -194,6 +203,24 @@ hand-authored walk cycle, so the frame indices per animation state
 (`CORGI_ANIMATIONS` in `AssetConfig.ts`) were chosen by visually auditing
 each row and picking the poses that read best together. Swap in a
 purpose-built sheet later by only editing that one block.
+
+**`corgi-spritesheet-aligned.png`** is a processed copy of the original
+`corgi-spritesheet.png` (the original is kept untouched alongside it). The
+source art's transparent padding below the dog varies wildly frame-to-frame
+— a fairly consistent ~25px on idle frames, but up to ~65px on some
+run-cycle "leap" frames — so a single fixed sprite origin made the corgi
+visibly float by a different amount almost every frame, worst while
+running. The aligned copy shifts each used frame's content so its lowest
+opaque pixel sits flush with the frame's bottom edge, so a plain
+`origin(0.5, 1)` lines up with the ground consistently. (A per-frame
+`Frame.customPivot` was tried first instead of touching the art, but Arcade
+Physics' `Body.preUpdate` re-derives world position from the sprite's
+_current_ display origin on every step — see `updateFromGameObject` in
+Phaser's source — so a pivot that changes with the animation frame feeds
+back into the simulated position itself and breaks grounding. Fixing the
+asset once, offline, avoids that class of bug entirely.) If a redrawn,
+baseline-aligned sheet is dropped in later, point `ASSET_PATHS.corgi` back
+at it and this preprocessing is no longer needed.
 
 ### Adding audio
 

@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { IMAGE_KEYS } from '@/config/AssetConfig';
+import { OBSTACLE } from '@/config/GameConfig';
 import type { Recyclable } from '@/types';
 
 export type ObstacleVariant = 'rock' | 'log';
@@ -26,6 +27,7 @@ export class Obstacle extends Phaser.Physics.Arcade.Sprite implements Recyclable
     scene.physics.add.existing(this);
     this.setDepth(6);
     this.setOrigin(0.5, 1);
+    this.setScale(OBSTACLE.scale);
   }
 
   activate(x: number, y: number, variant: ObstacleVariant): void {

@@ -211,7 +211,7 @@ export class SpawnSystem {
       const variant = this.rng.pick(OBSTACLE_VARIANTS);
       const obstacle = obtain(this.obstacles, () => new Obstacle(this.scene, 0, 0));
       obstacle.activate(x, this.groundY, variant);
-      return this.scene.textures.get(obstacle.texture.key).getSourceImage().width;
+      return obstacle.displayWidth;
     };
 
     const firstWidth = spawnOne(screenX);

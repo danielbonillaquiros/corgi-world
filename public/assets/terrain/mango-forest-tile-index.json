@@ -1,0 +1,2454 @@
+{
+  "image": "Corgi_World_Mango_Forest_Tileset.png",
+  "tileWidth": 32,
+  "tileHeight": 32,
+  "columns": 16,
+  "rows": 8,
+  "imageWidth": 512,
+  "imageHeight": 256,
+  "margin": 0,
+  "spacing": 0,
+  "indexing": "zero-based Phaser spritesheet frame = row * 16 + column. For Tiled IDs add firstgid. Multi-cell obstacles use adjacent source rectangle; collision bounds are local [left,top,rightExclusive,bottomExclusive]. Terrain collision top is a recommended nominal height, independent of decorative grass tips. For exact modular matching, compare opposite edgeProfiles on neighboring terrain/platform tiles. Matching hashes mean identical RGBA edge strips. Use terrain corners according to their named side and cutout.",
+  "tiles": [
+    {
+      "id": 0,
+      "name": "grass_left",
+      "category": "terrain",
+      "row": 0,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": false,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 1,
+      "name": "grass_middle_1",
+      "category": "terrain",
+      "row": 0,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 2,
+      "name": "grass_middle_2",
+      "category": "terrain",
+      "row": 0,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 3,
+      "name": "grass_middle_3",
+      "category": "terrain",
+      "row": 0,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 4,
+      "name": "grass_middle_4",
+      "category": "terrain",
+      "row": 0,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 5,
+      "name": "grass_middle_5",
+      "category": "terrain",
+      "row": 0,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 6,
+      "name": "grass_middle_6",
+      "category": "terrain",
+      "row": 0,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 7,
+      "name": "grass_right",
+      "category": "terrain",
+      "row": 0,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 8,
+      "name": "grass_left_alt",
+      "category": "terrain",
+      "row": 0,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": false,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 9,
+      "name": "grass_middle_7",
+      "category": "terrain",
+      "row": 0,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 10,
+      "name": "grass_middle_8",
+      "category": "terrain",
+      "row": 0,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 11,
+      "name": "grass_middle_9",
+      "category": "terrain",
+      "row": 0,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 12,
+      "name": "grass_right_alt",
+      "category": "terrain",
+      "row": 0,
+      "column": 12,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": true,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 13,
+      "name": "ground_block_1",
+      "category": "terrain",
+      "row": 0,
+      "column": 13,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": false,
+        "right": false,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 14,
+      "name": "ground_block_2",
+      "category": "terrain",
+      "row": 0,
+      "column": 14,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": false,
+        "right": false,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 15,
+      "name": "ground_block_3",
+      "category": "terrain",
+      "row": 0,
+      "column": 15,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "top": 5,
+        "solid": true
+      },
+      "connect": {
+        "left": false,
+        "right": false,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 16,
+      "name": "soil_fill_1",
+      "category": "terrain",
+      "row": 1,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "8debdbbc41cd",
+        "top": "8debdbbc41cd",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 17,
+      "name": "soil_fill_2",
+      "category": "terrain",
+      "row": 1,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "8debdbbc41cd",
+        "top": "8debdbbc41cd",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 18,
+      "name": "soil_fill_3",
+      "category": "terrain",
+      "row": 1,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "8debdbbc41cd",
+        "top": "8debdbbc41cd",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 19,
+      "name": "soil_fill_4",
+      "category": "terrain",
+      "row": 1,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "8debdbbc41cd",
+        "top": "8debdbbc41cd",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 20,
+      "name": "soil_wall_left_1",
+      "category": "terrain",
+      "row": 1,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": false,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "8debdbbc41cd",
+        "top": "9df7e78c506c",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 21,
+      "name": "soil_wall_left_2",
+      "category": "terrain",
+      "row": 1,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": false,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "8debdbbc41cd",
+        "top": "9df7e78c506c",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 22,
+      "name": "soil_wall_left_3",
+      "category": "terrain",
+      "row": 1,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": false,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "8debdbbc41cd",
+        "top": "9df7e78c506c",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 23,
+      "name": "soil_wall_right_1",
+      "category": "terrain",
+      "row": 1,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "38723a2e5e8a",
+        "top": "926ad60a9a4f",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 24,
+      "name": "soil_wall_right_2",
+      "category": "terrain",
+      "row": 1,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "38723a2e5e8a",
+        "top": "926ad60a9a4f",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 25,
+      "name": "soil_wall_right_3",
+      "category": "terrain",
+      "row": 1,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "38723a2e5e8a",
+        "top": "926ad60a9a4f",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 26,
+      "name": "soil_base_1",
+      "category": "terrain",
+      "row": 1,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "926ad60a9a4f",
+        "top": "8debdbbc41cd",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 27,
+      "name": "soil_base_2",
+      "category": "terrain",
+      "row": 1,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "926ad60a9a4f",
+        "top": "8debdbbc41cd",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 28,
+      "name": "soil_base_3",
+      "category": "terrain",
+      "row": 1,
+      "column": 12,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "926ad60a9a4f",
+        "top": "8debdbbc41cd",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 29,
+      "name": "soil_base_4",
+      "category": "terrain",
+      "row": 1,
+      "column": 13,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": true,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "926ad60a9a4f",
+        "top": "8debdbbc41cd",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 30,
+      "name": "soil_base_left",
+      "category": "terrain",
+      "row": 1,
+      "column": 14,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": false,
+        "right": true,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "926ad60a9a4f",
+        "top": "9df7e78c506c",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 31,
+      "name": "soil_base_right",
+      "category": "terrain",
+      "row": 1,
+      "column": 15,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": false,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "38723a2e5e8a",
+        "top": "926ad60a9a4f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 32,
+      "name": "soil_bottom_left_alt",
+      "category": "terrain",
+      "row": 2,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": false,
+        "right": true,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "926ad60a9a4f",
+        "top": "9df7e78c506c",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 33,
+      "name": "soil_bottom_right_alt",
+      "category": "terrain",
+      "row": 2,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": true,
+        "right": false,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "38723a2e5e8a",
+        "top": "926ad60a9a4f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 34,
+      "name": "inner_top_left",
+      "category": "terrain",
+      "row": 2,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "8debdbbc41cd",
+        "top": "9df7e78c506c",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 35,
+      "name": "inner_top_right",
+      "category": "terrain",
+      "row": 2,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "44a91c2c88ad",
+        "top": "926ad60a9a4f",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 36,
+      "name": "inner_bottom_left",
+      "category": "terrain",
+      "row": 2,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "8debdbbc41cd",
+        "top": "8debdbbc41cd",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 37,
+      "name": "inner_bottom_right",
+      "category": "terrain",
+      "row": 2,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "926ad60a9a4f",
+        "top": "8debdbbc41cd",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 38,
+      "name": "inner_top_left_alt",
+      "category": "terrain",
+      "row": 2,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "8debdbbc41cd",
+        "top": "9df7e78c506c",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 39,
+      "name": "inner_top_right_alt",
+      "category": "terrain",
+      "row": 2,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "44a91c2c88ad",
+        "top": "926ad60a9a4f",
+        "bottom": "8debdbbc41cd"
+      }
+    },
+    {
+      "id": 40,
+      "name": "inner_bottom_left_alt",
+      "category": "terrain",
+      "row": 2,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "926ad60a9a4f",
+        "right": "8debdbbc41cd",
+        "top": "8debdbbc41cd",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 41,
+      "name": "inner_bottom_right_alt",
+      "category": "terrain",
+      "row": 2,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "edgeProfiles": {
+        "left": "8debdbbc41cd",
+        "right": "926ad60a9a4f",
+        "top": "8debdbbc41cd",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 42,
+      "name": "soil_pillar",
+      "category": "terrain",
+      "row": 2,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": false,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "93a88f39815b",
+        "bottom": "93a88f39815b"
+      }
+    },
+    {
+      "id": 43,
+      "name": "soil_pillar_base",
+      "category": "terrain",
+      "row": 2,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true
+      },
+      "connect": {
+        "top": true,
+        "left": false,
+        "right": false,
+        "bottom": false
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "93a88f39815b",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 44,
+      "name": "grass_pillar_top",
+      "category": "terrain",
+      "row": 2,
+      "column": 12,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true,
+        "top": 5
+      },
+      "connect": {
+        "top": false,
+        "left": false,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "93a88f39815b"
+      }
+    },
+    {
+      "id": 45,
+      "name": "grass_top_left_alt2",
+      "category": "terrain",
+      "row": 2,
+      "column": 13,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true,
+        "top": 5
+      },
+      "connect": {
+        "top": false,
+        "left": false,
+        "right": true,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "44a91c2c88ad",
+        "top": "38723a2e5e8a",
+        "bottom": "9df7e78c506c"
+      }
+    },
+    {
+      "id": 46,
+      "name": "grass_top_right_alt2",
+      "category": "terrain",
+      "row": 2,
+      "column": 14,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "solid": true,
+        "top": 5
+      },
+      "connect": {
+        "top": false,
+        "left": true,
+        "right": false,
+        "bottom": true
+      },
+      "edgeProfiles": {
+        "left": "44a91c2c88ad",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "926ad60a9a4f"
+      }
+    },
+    {
+      "id": 48,
+      "name": "earth_platform_left",
+      "category": "platform",
+      "row": 3,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "08bc98cd3b62",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 49,
+      "name": "earth_platform_middle_1",
+      "category": "platform",
+      "row": 3,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "08bc98cd3b62",
+        "right": "08bc98cd3b62",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 50,
+      "name": "earth_platform_middle_2",
+      "category": "platform",
+      "row": 3,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "08bc98cd3b62",
+        "right": "08bc98cd3b62",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 51,
+      "name": "earth_platform_middle_3",
+      "category": "platform",
+      "row": 3,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "08bc98cd3b62",
+        "right": "08bc98cd3b62",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 52,
+      "name": "earth_platform_middle_4",
+      "category": "platform",
+      "row": 3,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "08bc98cd3b62",
+        "right": "08bc98cd3b62",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 53,
+      "name": "earth_platform_right",
+      "category": "platform",
+      "row": 3,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "08bc98cd3b62",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 54,
+      "name": "earth_platform_left_6",
+      "category": "platform",
+      "row": 3,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "08bc98cd3b62",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 55,
+      "name": "earth_platform_right_7",
+      "category": "platform",
+      "row": 3,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "earth",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "08bc98cd3b62",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 56,
+      "name": "stone_platform_left",
+      "category": "platform",
+      "row": 3,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "222224abea8e",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 57,
+      "name": "stone_platform_middle_1",
+      "category": "platform",
+      "row": 3,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "222224abea8e",
+        "right": "222224abea8e",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 58,
+      "name": "stone_platform_middle_2",
+      "category": "platform",
+      "row": 3,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "222224abea8e",
+        "right": "222224abea8e",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 59,
+      "name": "stone_platform_middle_3",
+      "category": "platform",
+      "row": 3,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "222224abea8e",
+        "right": "222224abea8e",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 60,
+      "name": "stone_platform_middle_4",
+      "category": "platform",
+      "row": 3,
+      "column": 12,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "222224abea8e",
+        "right": "222224abea8e",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 61,
+      "name": "stone_platform_right",
+      "category": "platform",
+      "row": 3,
+      "column": 13,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "222224abea8e",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 62,
+      "name": "stone_platform_left_6",
+      "category": "platform",
+      "row": 3,
+      "column": 14,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "222224abea8e",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 63,
+      "name": "stone_platform_right_7",
+      "category": "platform",
+      "row": 3,
+      "column": 15,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "stone",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "222224abea8e",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 64,
+      "name": "branch_platform_left",
+      "category": "platform",
+      "row": 4,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "0545edf105f3",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 65,
+      "name": "branch_platform_middle_1",
+      "category": "platform",
+      "row": 4,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0545edf105f3",
+        "right": "0545edf105f3",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 66,
+      "name": "branch_platform_middle_2",
+      "category": "platform",
+      "row": 4,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0545edf105f3",
+        "right": "0545edf105f3",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 67,
+      "name": "branch_platform_middle_3",
+      "category": "platform",
+      "row": 4,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0545edf105f3",
+        "right": "0545edf105f3",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 68,
+      "name": "branch_platform_middle_4",
+      "category": "platform",
+      "row": 4,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0545edf105f3",
+        "right": "0545edf105f3",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 69,
+      "name": "branch_platform_right",
+      "category": "platform",
+      "row": 4,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "0545edf105f3",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 70,
+      "name": "branch_platform_left_6",
+      "category": "platform",
+      "row": 4,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "0545edf105f3",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 71,
+      "name": "branch_platform_right_7",
+      "category": "platform",
+      "row": 4,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "branch",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "0545edf105f3",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 72,
+      "name": "log_platform_left",
+      "category": "platform",
+      "row": 4,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "0f6e91c9b811",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 73,
+      "name": "log_platform_middle_1",
+      "category": "platform",
+      "row": 4,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0f6e91c9b811",
+        "right": "0f6e91c9b811",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 74,
+      "name": "log_platform_middle_2",
+      "category": "platform",
+      "row": 4,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0f6e91c9b811",
+        "right": "0f6e91c9b811",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 75,
+      "name": "log_platform_middle_3",
+      "category": "platform",
+      "row": 4,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0f6e91c9b811",
+        "right": "0f6e91c9b811",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 76,
+      "name": "log_platform_middle_4",
+      "category": "platform",
+      "row": 4,
+      "column": 12,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "middle",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "0f6e91c9b811",
+        "right": "0f6e91c9b811",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 77,
+      "name": "log_platform_right",
+      "category": "platform",
+      "row": 4,
+      "column": 13,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "0f6e91c9b811",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 78,
+      "name": "log_platform_left_6",
+      "category": "platform",
+      "row": 4,
+      "column": 14,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "left",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": false,
+        "right": true
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "0f6e91c9b811",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 79,
+      "name": "log_platform_right_7",
+      "category": "platform",
+      "row": 4,
+      "column": 15,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "family": "log",
+      "part": "right",
+      "collision": {
+        "top": 5,
+        "oneWay": true
+      },
+      "connect": {
+        "left": true,
+        "right": false
+      },
+      "edgeProfiles": {
+        "left": "0f6e91c9b811",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 80,
+      "name": "rock_small",
+      "category": "obstacle",
+      "row": 5,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          9,
+          20,
+          23,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 81,
+      "name": "rock_small_alt",
+      "category": "obstacle",
+      "row": 5,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          8,
+          19,
+          25,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 82,
+      "name": "boulder",
+      "category": "obstacle",
+      "row": 5,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          4,
+          9,
+          29,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 83,
+      "name": "boulder_alt",
+      "category": "obstacle",
+      "row": 5,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          3,
+          7,
+          30,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 84,
+      "name": "fallen_branch",
+      "category": "obstacle",
+      "row": 5,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          2,
+          10,
+          30,
+          30
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 85,
+      "name": "fallen_branch_alt",
+      "category": "obstacle",
+      "row": 5,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          2,
+          10,
+          31,
+          30
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 86,
+      "name": "stump",
+      "category": "obstacle",
+      "row": 5,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          4,
+          8,
+          28,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 87,
+      "name": "stump_alt",
+      "category": "obstacle",
+      "row": 5,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          4,
+          7,
+          28,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 88,
+      "name": "arching_root",
+      "category": "obstacle",
+      "row": 5,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          2,
+          12,
+          30,
+          30
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 89,
+      "name": "arching_root_alt",
+      "category": "obstacle",
+      "row": 5,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          3,
+          9,
+          30,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 90,
+      "name": "fallen_log",
+      "category": "obstacle",
+      "row": 5,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          2,
+          15,
+          30,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 91,
+      "name": "fallen_log_alt",
+      "category": "obstacle",
+      "row": 5,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          2,
+          15,
+          30,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 92,
+      "name": "wide_boulder",
+      "category": "obstacle",
+      "row": 5,
+      "column": 12,
+      "widthInTiles": 2,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          6,
+          4,
+          59,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 94,
+      "name": "wide_log",
+      "category": "obstacle",
+      "row": 5,
+      "column": 14,
+      "widthInTiles": 2,
+      "heightInTiles": 1,
+      "collision": {
+        "bounds": [
+          2,
+          12,
+          64,
+          31
+        ],
+        "solid": true
+      }
+    },
+    {
+      "id": 96,
+      "name": "fern_small",
+      "category": "decoration",
+      "row": 6,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 97,
+      "name": "fern_large",
+      "category": "decoration",
+      "row": 6,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 98,
+      "name": "bush_small",
+      "category": "decoration",
+      "row": 6,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 99,
+      "name": "bush_large",
+      "category": "decoration",
+      "row": 6,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 100,
+      "name": "wild_grass",
+      "category": "decoration",
+      "row": 6,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 101,
+      "name": "tall_grass",
+      "category": "decoration",
+      "row": 6,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 102,
+      "name": "broad_leaves",
+      "category": "decoration",
+      "row": 6,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 103,
+      "name": "mango_seedling",
+      "category": "decoration",
+      "row": 6,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 104,
+      "name": "flowers_coral",
+      "category": "decoration",
+      "row": 6,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 105,
+      "name": "flowers_gold",
+      "category": "decoration",
+      "row": 6,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 106,
+      "name": "mushrooms_red",
+      "category": "decoration",
+      "row": 6,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 107,
+      "name": "mushrooms_tan",
+      "category": "decoration",
+      "row": 6,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 108,
+      "name": "fallen_leaves",
+      "category": "decoration",
+      "row": 6,
+      "column": 12,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 109,
+      "name": "pebble",
+      "category": "decoration",
+      "row": 6,
+      "column": 13,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 110,
+      "name": "moss_patch",
+      "category": "decoration",
+      "row": 6,
+      "column": 14,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 111,
+      "name": "fallen_mango",
+      "category": "decoration",
+      "row": 6,
+      "column": 15,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 112,
+      "name": "fern_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 0,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 113,
+      "name": "bush_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 1,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 114,
+      "name": "grass_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 2,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 115,
+      "name": "grass_tall_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 3,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 116,
+      "name": "young_mango_plant",
+      "category": "decoration",
+      "row": 7,
+      "column": 4,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 117,
+      "name": "flowers_coral_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 5,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 118,
+      "name": "flowers_gold_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 6,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 119,
+      "name": "mushroom_cluster_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 7,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 120,
+      "name": "fallen_leaves_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 8,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 121,
+      "name": "pebbles_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 9,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 122,
+      "name": "moss_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 10,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 123,
+      "name": "fallen_mango_pair",
+      "category": "decoration",
+      "row": 7,
+      "column": 11,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 124,
+      "name": "decor_mossy_stone",
+      "category": "decoration",
+      "row": 7,
+      "column": 12,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    },
+    {
+      "id": 125,
+      "name": "bush_tall_alt",
+      "category": "decoration",
+      "row": 7,
+      "column": 13,
+      "widthInTiles": 1,
+      "heightInTiles": 1,
+      "collision": null
+    }
+  ],
+  "unusedCells": [
+    47,
+    126,
+    127
+  ]
+}
