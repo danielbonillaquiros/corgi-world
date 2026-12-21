@@ -1,0 +1,93 @@
+/**
+ * Asset manifest: keys, paths and sprite-sheet layout.
+ *
+ * The corgi sheet is a plain 8x6 grid (181x181 px/frame, verified by
+ * inspecting the source PNG) rather than a hand-authored walk-cycle, so the
+ * frame indices below were chosen by visually auditing each row and picking
+ * the poses that best match each animation state. If a redrawn, purpose-built
+ * sheet is dropped in later, only this file needs to change.
+ */
+
+export const IMAGE_KEYS = {
+  corgi: 'corgi',
+  skyGradient: 'bg-sky-gradient',
+  distantLandscape: 'bg-distant-landscape',
+  middleForest: 'bg-middle-forest',
+  foregroundVegetation: 'bg-foreground-vegetation',
+  groundTile: 'ground-tile',
+  mango: 'mango-collectible',
+  obstacleRock: 'obstacle-rock',
+  obstacleLog: 'obstacle-log',
+  particleSpark: 'fx-spark',
+  particleDust: 'fx-dust',
+  decorPebble: 'decor-pebble',
+  decorTuft: 'decor-tuft',
+} as const;
+
+export const ASSET_PATHS = {
+  corgi: 'assets/characters/corgi-spritesheet.png',
+  distantLandscape: 'assets/backgrounds/mango-forest-morning-horizon.png',
+  middleForest: 'assets/backgrounds/seamless-mango-forest-pixel-art-layer.png',
+  foregroundVegetation: 'assets/backgrounds/tropical-mango-undergrowth-pixel-strip.png',
+  mango: 'assets/collectibles/mango-sprite-sheet.png',
+};
+
+export const AUDIO_KEYS = {
+  music: 'sfx-music',
+  ambient: 'sfx-ambient',
+  jump: 'sfx-jump',
+  land: 'sfx-land',
+  collect: 'sfx-collect',
+  gameOver: 'sfx-gameover',
+} as const;
+
+/** Optional audio files. Missing files fail loading gracefully (see
+ * PreloadScene) and AudioSystem simply stays silent for that key. */
+export const AUDIO_PATHS: Partial<Record<keyof typeof AUDIO_KEYS, string>> = {
+  music: 'assets/audio/music.mp3',
+  ambient: 'assets/audio/ambient-forest.mp3',
+  jump: 'assets/audio/jump.mp3',
+  land: 'assets/audio/land.mp3',
+  collect: 'assets/audio/collect.mp3',
+  gameOver: 'assets/audio/gameover.mp3',
+};
+
+export const CORGI_SHEET = {
+  frameWidth: 181,
+  frameHeight: 181,
+  columns: 8,
+  rows: 6,
+};
+
+/** 8 frames of a gentle shimmer/bob cycle, 32x32 each, single row. */
+export const MANGO_SHEET = {
+  frameWidth: 32,
+  frameHeight: 32,
+  columns: 8,
+};
+
+/** frame(row, col) -> linear frame index into the 8x6 sheet. */
+function f(row: number, col: number): number {
+  return row * CORGI_SHEET.columns + col;
+}
+
+/**
+ * Curated frame picks per animation state, keyed to rows that read well
+ * together (consistent lighting/pose family within a row).
+ */
+export const CORGI_ANIMATIONS = {
+  idle: {
+    frames: [f(0, 0), f(0, 1), f(0, 2), f(0, 3), f(0, 4), f(0, 5), f(0, 6), f(0, 7)],
+    frameRate: 5,
+    repeat: -1,
+  },
+  run: {
+    frames: [f(1, 0), f(1, 1), f(1, 2), f(1, 3), f(1, 4), f(1, 5), f(1, 6), f(1, 7)],
+    frameRate: 14,
+    repeat: -1,
+  },
+  jump: { frames: [f(2, 3)], frameRate: 1, repeat: 0 },
+  fall: { frames: [f(2, 4)], frameRate: 1, repeat: 0 },
+  land: { frames: [f(3, 3)], frameRate: 1, repeat: 0 },
+  hit: { frames: [f(2, 1)], frameRate: 1, repeat: 0 },
+} as const;
