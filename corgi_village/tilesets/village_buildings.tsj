@@ -1,0 +1,57 @@
+{
+  "columns": 2,
+  "image": "../assets/terrain/corgi-village-buildings.png",
+  "imageheight": 384,
+  "imagewidth": 384,
+  "margin": 0,
+  "name": "village_buildings",
+  "spacing": 0,
+  "tilecount": 4,
+  "tileheight": 192,
+  "tilewidth": 192,
+  "type": "tileset",
+  "tiledversion": "1.10.2",
+  "version": "1.10",
+  "tiles": [
+    {
+      "id": 0,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "treehouse"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "mango_market"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "adventure_workshop"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "adventure_gate"
+        }
+      ]
+    }
+  ]
+}

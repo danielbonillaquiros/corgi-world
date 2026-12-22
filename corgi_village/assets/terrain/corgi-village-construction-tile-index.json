@@ -1,0 +1,2410 @@
+{
+  "image": "Corgi_Village_Construction_Tileset.png",
+  "tileWidth": 32,
+  "tileHeight": 32,
+  "columns": 16,
+  "rows": 8,
+  "imageWidth": 512,
+  "imageHeight": 256,
+  "spacing": 0,
+  "margin": 0,
+  "indexing": "Zero based sprite frame / local tileset ID = row*16 + column; on a Tiled map global GID = firstgid + local ID.",
+  "notes": [
+    "All standard floors, bridge decks, and landings have nominal surfaceY=0. Suspended platforms have surfaceY=22 and are a separate family. Railings occupy the cell above their deck. Use floor-to-rope-bridge and rope-bridge-to-floor adapters to connect standard floor and bridge midsections without a gap.",
+    "Collision metadata is advisory; set up actual Phaser collision, one-way platform, stairs, and ladder behavior in the game.",
+    "Compatible interchangeable center sections have identical join edge signatures. Compare opposing edgeProfiles for pixel-identical seam strips. Roof slope profiles specify left and right edge heights; slope and ridge tiles may use the full shingle-fill tiles below. Fascia pieces are overlays."
+  ],
+  "families": {
+    "deck": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      61,
+      62,
+      63,
+      112,
+      113,
+      114,
+      115
+    ],
+    "beam_h10": [
+      16,
+      17,
+      18
+    ],
+    "column_v10": [
+      19,
+      20,
+      21
+    ],
+    "column_v16": [
+      22,
+      23,
+      24
+    ],
+    "rope_bridge": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "bridge_adapter": [
+      44,
+      47
+    ],
+    "ladder_wide": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "ladder_narrow": [
+      54,
+      55,
+      56
+    ],
+    "stairs_45": [
+      57,
+      58,
+      59,
+      60
+    ],
+    "wood_fence": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "rope_fence": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+    ],
+    "wall_h": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      93,
+      95,
+      125,
+      126
+    ],
+    "wall_v": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      94
+    ],
+    "flat_roof": [
+      96,
+      97,
+      98,
+      99,
+      111
+    ],
+    "pitched_roof": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "roof_fill": [
+      107,
+      108
+    ],
+    "hanging_deck": [
+      116,
+      117,
+      118,
+      119
+    ],
+    "vertical_rope": [
+      120
+    ]
+  },
+  "tiles": [
+    {
+      "id": 0,
+      "row": 0,
+      "column": 0,
+      "name": "floor_gold_left_0",
+      "category": "floor",
+      "family": "deck",
+      "part": "left",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "8e098d66ad8b",
+        "top": "d7a78b10fd55",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 1,
+      "row": 0,
+      "column": 1,
+      "name": "floor_gold_middle_1",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "column": 2,
+      "name": "floor_gold_middle_2",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 3,
+      "row": 0,
+      "column": 3,
+      "name": "floor_red_middle_3",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "aba64186602e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 4,
+      "row": 0,
+      "column": 4,
+      "name": "floor_gold_middle_4",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 5,
+      "row": 0,
+      "column": 5,
+      "name": "floor_red_middle_5",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "aba64186602e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 6,
+      "row": 0,
+      "column": 6,
+      "name": "floor_gold_right_6",
+      "category": "floor",
+      "family": "deck",
+      "part": "right",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "38723a2e5e8a",
+        "top": "a7705abf62f4",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 7,
+      "row": 0,
+      "column": 7,
+      "name": "floor_gold_solo_7",
+      "category": "floor",
+      "family": "deck",
+      "part": "solo",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "053bd027887c",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 8,
+      "row": 0,
+      "column": 8,
+      "name": "floor_red_left_8",
+      "category": "floor",
+      "family": "deck",
+      "part": "left",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "8e098d66ad8b",
+        "top": "48b28569a27a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 9,
+      "row": 0,
+      "column": 9,
+      "name": "floor_red_middle_9",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "aba64186602e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 10,
+      "row": 0,
+      "column": 10,
+      "name": "floor_gold_middle_10",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 11,
+      "row": 0,
+      "column": 11,
+      "name": "floor_old_middle_11",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "4b5645a9f653",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 12,
+      "row": 0,
+      "column": 12,
+      "name": "floor_red_middle_12",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "aba64186602e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 13,
+      "row": 0,
+      "column": 13,
+      "name": "floor_red_right_13",
+      "category": "floor",
+      "family": "deck",
+      "part": "right",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "38723a2e5e8a",
+        "top": "a345632bb519",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 14,
+      "row": 0,
+      "column": 14,
+      "name": "floor_red_solo_14",
+      "category": "floor",
+      "family": "deck",
+      "part": "solo",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "040d75441380",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 16,
+      "row": 1,
+      "column": 0,
+      "name": "beam_horizontal_left",
+      "category": "beam",
+      "family": "beam_h10",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "dd01342d8f37",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 17,
+      "row": 1,
+      "column": 1,
+      "name": "beam_horizontal_middle",
+      "category": "beam",
+      "family": "beam_h10",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dd01342d8f37",
+        "right": "dd01342d8f37",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 18,
+      "row": 1,
+      "column": 2,
+      "name": "beam_horizontal_right",
+      "category": "beam",
+      "family": "beam_h10",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dd01342d8f37",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 19,
+      "row": 1,
+      "column": 3,
+      "name": "column_top",
+      "category": "column",
+      "family": "column_v10",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "44cea2958a8e"
+      }
+    },
+    {
+      "id": 20,
+      "row": 1,
+      "column": 4,
+      "name": "column_middle",
+      "category": "column",
+      "family": "column_v10",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "44cea2958a8e",
+        "bottom": "44cea2958a8e"
+      }
+    },
+    {
+      "id": 21,
+      "row": 1,
+      "column": 5,
+      "name": "column_bottom",
+      "category": "column",
+      "family": "column_v10",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "44cea2958a8e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 22,
+      "row": 1,
+      "column": 6,
+      "name": "thick_column_top",
+      "category": "column",
+      "family": "column_v16",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "babd0f840396"
+      }
+    },
+    {
+      "id": 23,
+      "row": 1,
+      "column": 7,
+      "name": "thick_column_middle",
+      "category": "column",
+      "family": "column_v16",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "babd0f840396",
+        "bottom": "babd0f840396"
+      }
+    },
+    {
+      "id": 24,
+      "row": 1,
+      "column": 8,
+      "name": "thick_column_bottom",
+      "category": "column",
+      "family": "column_v16",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "babd0f840396",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 25,
+      "row": 1,
+      "column": 9,
+      "name": "diagonal_support_up",
+      "category": "support",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "04286b48bcd5",
+        "right": "edb7cce66ba9",
+        "top": "3fe73d0517d1",
+        "bottom": "c20e142bac61"
+      }
+    },
+    {
+      "id": 26,
+      "row": 1,
+      "column": 10,
+      "name": "diagonal_support_down",
+      "category": "support",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "edb7cce66ba9",
+        "right": "04286b48bcd5",
+        "top": "2e23de2da222",
+        "bottom": "219ab124fd66"
+      }
+    },
+    {
+      "id": 27,
+      "row": 1,
+      "column": 11,
+      "name": "support_bracket_up",
+      "category": "support",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "fb0cf2a90a8c",
+        "top": "38723a2e5e8a",
+        "bottom": "c9ce66ee1bb2"
+      }
+    },
+    {
+      "id": 28,
+      "row": 1,
+      "column": 12,
+      "name": "support_bracket_down",
+      "category": "support",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "e54416bc495d",
+        "top": "38723a2e5e8a",
+        "bottom": "e54416bc495d"
+      }
+    },
+    {
+      "id": 29,
+      "row": 1,
+      "column": 13,
+      "name": "beam_cross_lashed",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dd01342d8f37",
+        "right": "dd01342d8f37",
+        "top": "44cea2958a8e",
+        "bottom": "44cea2958a8e"
+      }
+    },
+    {
+      "id": 30,
+      "row": 1,
+      "column": 14,
+      "name": "beam_t_lashed",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dd01342d8f37",
+        "right": "dd01342d8f37",
+        "top": "44cea2958a8e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 31,
+      "row": 1,
+      "column": 15,
+      "name": "beam_corner_lashed",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dd01342d8f37",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "44cea2958a8e"
+      }
+    },
+    {
+      "id": 32,
+      "row": 2,
+      "column": 0,
+      "name": "rope_bridge_gold_left_0",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "left",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "919105057efb",
+        "right": "7b0d5bc91536",
+        "top": "7ecbce21e730",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 33,
+      "row": 2,
+      "column": 1,
+      "name": "rope_bridge_gold_middle_1",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "7b0d5bc91536",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 34,
+      "row": 2,
+      "column": 2,
+      "name": "rope_bridge_old_middle_2",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "7b0d5bc91536",
+        "top": "4b5645a9f653",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 35,
+      "row": 2,
+      "column": 3,
+      "name": "rope_bridge_gold_middle_3",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "7b0d5bc91536",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 36,
+      "row": 2,
+      "column": 4,
+      "name": "rope_bridge_gold_middle_4",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "7b0d5bc91536",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 37,
+      "row": 2,
+      "column": 5,
+      "name": "rope_bridge_gold_right_5",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "right",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "14cc2df0b15d",
+        "top": "9de4e3b0e741",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 38,
+      "row": 2,
+      "column": 6,
+      "name": "rope_bridge_old_left_6",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "left",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "919105057efb",
+        "right": "7b0d5bc91536",
+        "top": "d4083f9429ce",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 39,
+      "row": 2,
+      "column": 7,
+      "name": "rope_bridge_old_middle_7",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "7b0d5bc91536",
+        "top": "4b5645a9f653",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 40,
+      "row": 2,
+      "column": 8,
+      "name": "rope_bridge_gold_middle_8",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "7b0d5bc91536",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 41,
+      "row": 2,
+      "column": 9,
+      "name": "rope_bridge_old_middle_9",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "7b0d5bc91536",
+        "top": "4b5645a9f653",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 42,
+      "row": 2,
+      "column": 10,
+      "name": "rope_bridge_old_right_10",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "right",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "14cc2df0b15d",
+        "top": "778b4b74913e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 43,
+      "row": 2,
+      "column": 11,
+      "name": "rope_bridge_gold_solo_11",
+      "category": "bridge",
+      "family": "rope_bridge",
+      "part": "solo",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "919105057efb",
+        "right": "14cc2df0b15d",
+        "top": "beb77f41f3a0",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 44,
+      "row": 2,
+      "column": 12,
+      "name": "floor_to_rope_bridge",
+      "category": "bridge_transition",
+      "family": "bridge_adapter",
+      "joins": {
+        "left": "deck",
+        "right": "rope_bridge"
+      },
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "7b0d5bc91536",
+        "top": "02133ec303c0",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 45,
+      "row": 2,
+      "column": 13,
+      "name": "rope_anchor_plate",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "3cb64f6885bb",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 46,
+      "row": 2,
+      "column": 14,
+      "name": "rope_suspension_yoke",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "ee2708c0a9e9",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 47,
+      "row": 2,
+      "column": 15,
+      "name": "rope_bridge_to_floor",
+      "category": "bridge_transition",
+      "family": "bridge_adapter",
+      "joins": {
+        "left": "rope_bridge",
+        "right": "deck"
+      },
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "7b0d5bc91536",
+        "right": "8e098d66ad8b",
+        "top": "8676dbf0438b",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 48,
+      "row": 3,
+      "column": 0,
+      "name": "ladder_wide_top_0",
+      "category": "ladder",
+      "family": "ladder_wide",
+      "part": "top",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          5,
+          0,
+          27,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "d68ac386cd6f"
+      }
+    },
+    {
+      "id": 49,
+      "row": 3,
+      "column": 1,
+      "name": "ladder_wide_middle_1",
+      "category": "ladder",
+      "family": "ladder_wide",
+      "part": "middle",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          5,
+          0,
+          27,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "d68ac386cd6f",
+        "bottom": "d68ac386cd6f"
+      }
+    },
+    {
+      "id": 50,
+      "row": 3,
+      "column": 2,
+      "name": "ladder_wide_middle_2",
+      "category": "ladder",
+      "family": "ladder_wide",
+      "part": "middle",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          5,
+          0,
+          27,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "d68ac386cd6f",
+        "bottom": "d68ac386cd6f"
+      }
+    },
+    {
+      "id": 51,
+      "row": 3,
+      "column": 3,
+      "name": "ladder_wide_middle_3",
+      "category": "ladder",
+      "family": "ladder_wide",
+      "part": "middle",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          5,
+          0,
+          27,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "d68ac386cd6f",
+        "bottom": "d68ac386cd6f"
+      }
+    },
+    {
+      "id": 52,
+      "row": 3,
+      "column": 4,
+      "name": "ladder_wide_bottom_4",
+      "category": "ladder",
+      "family": "ladder_wide",
+      "part": "bottom",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          5,
+          0,
+          27,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "d68ac386cd6f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 53,
+      "row": 3,
+      "column": 5,
+      "name": "ladder_wide_solo_5",
+      "category": "ladder",
+      "family": "ladder_wide",
+      "part": "solo",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          5,
+          0,
+          27,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 54,
+      "row": 3,
+      "column": 6,
+      "name": "ladder_narrow_top_6",
+      "category": "ladder",
+      "family": "ladder_narrow",
+      "part": "top",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          9,
+          0,
+          23,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "c1a463fe4f9d"
+      }
+    },
+    {
+      "id": 55,
+      "row": 3,
+      "column": 7,
+      "name": "ladder_narrow_middle_7",
+      "category": "ladder",
+      "family": "ladder_narrow",
+      "part": "middle",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          9,
+          0,
+          23,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "c1a463fe4f9d",
+        "bottom": "c1a463fe4f9d"
+      }
+    },
+    {
+      "id": 56,
+      "row": 3,
+      "column": 8,
+      "name": "ladder_narrow_bottom_8",
+      "category": "ladder",
+      "family": "ladder_narrow",
+      "part": "bottom",
+      "collision": {
+        "type": "climb",
+        "bounds": [
+          9,
+          0,
+          23,
+          32
+        ]
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "c1a463fe4f9d",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 57,
+      "row": 3,
+      "column": 9,
+      "name": "stairs_ascending_gold",
+      "category": "stairs",
+      "family": "stairs_45",
+      "direction": "up",
+      "collision": {
+        "type": "steps",
+        "stepWidth": 4,
+        "surfaceYs": [
+          28,
+          24,
+          20,
+          16,
+          12,
+          8,
+          4,
+          0
+        ]
+      },
+      "edgeProfiles": {
+        "left": "3eef800df288",
+        "right": "cc43c8f6a6ff",
+        "top": "c0bb0377ed7f",
+        "bottom": "7d8dd3b3ddec"
+      }
+    },
+    {
+      "id": 58,
+      "row": 3,
+      "column": 10,
+      "name": "stairs_descending_gold",
+      "category": "stairs",
+      "family": "stairs_45",
+      "direction": "down",
+      "collision": {
+        "type": "steps",
+        "stepWidth": 4,
+        "surfaceYs": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28
+        ]
+      },
+      "edgeProfiles": {
+        "left": "cc43c8f6a6ff",
+        "right": "3eef800df288",
+        "top": "92f7a403e3c0",
+        "bottom": "ac40a8c6c4fd"
+      }
+    },
+    {
+      "id": 59,
+      "row": 3,
+      "column": 11,
+      "name": "stairs_ascending_red",
+      "category": "stairs",
+      "family": "stairs_45",
+      "direction": "up",
+      "collision": {
+        "type": "steps",
+        "stepWidth": 4,
+        "surfaceYs": [
+          28,
+          24,
+          20,
+          16,
+          12,
+          8,
+          4,
+          0
+        ]
+      },
+      "edgeProfiles": {
+        "left": "367a40b7eebb",
+        "right": "d72cec078569",
+        "top": "58f14f33898b",
+        "bottom": "ef6b71ca0ff0"
+      }
+    },
+    {
+      "id": 60,
+      "row": 3,
+      "column": 12,
+      "name": "stairs_descending_red",
+      "category": "stairs",
+      "family": "stairs_45",
+      "direction": "down",
+      "collision": {
+        "type": "steps",
+        "stepWidth": 4,
+        "surfaceYs": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28
+        ]
+      },
+      "edgeProfiles": {
+        "left": "d72cec078569",
+        "right": "367a40b7eebb",
+        "top": "c80d842ed3fa",
+        "bottom": "4a3ff02cfb87"
+      }
+    },
+    {
+      "id": 61,
+      "row": 3,
+      "column": 13,
+      "name": "landing_left",
+      "category": "landing",
+      "family": "deck",
+      "part": "left",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "8e098d66ad8b",
+        "top": "d7a78b10fd55",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 62,
+      "row": 3,
+      "column": 14,
+      "name": "landing_middle",
+      "category": "landing",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "b812c33e408f",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 63,
+      "row": 3,
+      "column": 15,
+      "name": "landing_right",
+      "category": "landing",
+      "family": "deck",
+      "part": "right",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "38723a2e5e8a",
+        "top": "a7705abf62f4",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 64,
+      "row": 4,
+      "column": 0,
+      "name": "wood_fence_left_0",
+      "category": "railing",
+      "family": "wood_fence",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "eae2f59c598d",
+        "top": "38723a2e5e8a",
+        "bottom": "24e89ce1a35b"
+      }
+    },
+    {
+      "id": 65,
+      "row": 4,
+      "column": 1,
+      "name": "wood_fence_middle_1",
+      "category": "railing",
+      "family": "wood_fence",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "eae2f59c598d",
+        "right": "eae2f59c598d",
+        "top": "38723a2e5e8a",
+        "bottom": "eb77f352ad7f"
+      }
+    },
+    {
+      "id": 66,
+      "row": 4,
+      "column": 2,
+      "name": "wood_fence_middle_2",
+      "category": "railing",
+      "family": "wood_fence",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "eae2f59c598d",
+        "right": "eae2f59c598d",
+        "top": "38723a2e5e8a",
+        "bottom": "5c1f1f7ebb05"
+      }
+    },
+    {
+      "id": 67,
+      "row": 4,
+      "column": 3,
+      "name": "wood_fence_middle_3",
+      "category": "railing",
+      "family": "wood_fence",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "eae2f59c598d",
+        "right": "eae2f59c598d",
+        "top": "38723a2e5e8a",
+        "bottom": "eb77f352ad7f"
+      }
+    },
+    {
+      "id": 68,
+      "row": 4,
+      "column": 4,
+      "name": "wood_fence_right_4",
+      "category": "railing",
+      "family": "wood_fence",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "eae2f59c598d",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "e6eab828d36f"
+      }
+    },
+    {
+      "id": 69,
+      "row": 4,
+      "column": 5,
+      "name": "wood_fence_solo_5",
+      "category": "railing",
+      "family": "wood_fence",
+      "part": "solo",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "716d7a3553aa"
+      }
+    },
+    {
+      "id": 70,
+      "row": 4,
+      "column": 6,
+      "name": "rope_fence_left_6",
+      "category": "railing",
+      "family": "rope_fence",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "0e75612a74ef",
+        "right": "98c5a5283259",
+        "top": "38723a2e5e8a",
+        "bottom": "24e89ce1a35b"
+      }
+    },
+    {
+      "id": 71,
+      "row": 4,
+      "column": 7,
+      "name": "rope_fence_middle_7",
+      "category": "railing",
+      "family": "rope_fence",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "98c5a5283259",
+        "right": "98c5a5283259",
+        "top": "38723a2e5e8a",
+        "bottom": "eb77f352ad7f"
+      }
+    },
+    {
+      "id": 72,
+      "row": 4,
+      "column": 8,
+      "name": "rope_fence_middle_8",
+      "category": "railing",
+      "family": "rope_fence",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "98c5a5283259",
+        "right": "98c5a5283259",
+        "top": "38723a2e5e8a",
+        "bottom": "5c1f1f7ebb05"
+      }
+    },
+    {
+      "id": 73,
+      "row": 4,
+      "column": 9,
+      "name": "rope_fence_middle_9",
+      "category": "railing",
+      "family": "rope_fence",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "98c5a5283259",
+        "right": "98c5a5283259",
+        "top": "38723a2e5e8a",
+        "bottom": "eb77f352ad7f"
+      }
+    },
+    {
+      "id": 74,
+      "row": 4,
+      "column": 10,
+      "name": "rope_fence_middle_10",
+      "category": "railing",
+      "family": "rope_fence",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "98c5a5283259",
+        "right": "98c5a5283259",
+        "top": "38723a2e5e8a",
+        "bottom": "eb77f352ad7f"
+      }
+    },
+    {
+      "id": 75,
+      "row": 4,
+      "column": 11,
+      "name": "rope_fence_right_11",
+      "category": "railing",
+      "family": "rope_fence",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "98c5a5283259",
+        "right": "3039c935d1a9",
+        "top": "38723a2e5e8a",
+        "bottom": "e6eab828d36f"
+      }
+    },
+    {
+      "id": 76,
+      "row": 4,
+      "column": 12,
+      "name": "rope_fence_solo_12",
+      "category": "railing",
+      "family": "rope_fence",
+      "part": "solo",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "0e75612a74ef",
+        "right": "3039c935d1a9",
+        "top": "38723a2e5e8a",
+        "bottom": "716d7a3553aa"
+      }
+    },
+    {
+      "id": 77,
+      "row": 4,
+      "column": 13,
+      "name": "wood_fence_post",
+      "category": "railing",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "6a9059c7f443"
+      }
+    },
+    {
+      "id": 78,
+      "row": 4,
+      "column": 14,
+      "name": "rope_fence_post",
+      "category": "railing",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "6a9059c7f443"
+      }
+    },
+    {
+      "id": 80,
+      "row": 5,
+      "column": 0,
+      "name": "wall_h_gold_fill_0",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "f8e8df310fe5",
+        "right": "f8e8df310fe5",
+        "top": "e401c66a2ead",
+        "bottom": "e401c66a2ead"
+      }
+    },
+    {
+      "id": 81,
+      "row": 5,
+      "column": 1,
+      "name": "wall_h_red_fill_1",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "f8e8df310fe5",
+        "right": "f8e8df310fe5",
+        "top": "e401c66a2ead",
+        "bottom": "e401c66a2ead"
+      }
+    },
+    {
+      "id": 82,
+      "row": 5,
+      "column": 2,
+      "name": "wall_h_old_fill_2",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "f8e8df310fe5",
+        "right": "f8e8df310fe5",
+        "top": "e401c66a2ead",
+        "bottom": "e401c66a2ead"
+      }
+    },
+    {
+      "id": 83,
+      "row": 5,
+      "column": 3,
+      "name": "wall_h_gold_left_3",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "67a14d70dc1b",
+        "right": "f8e8df310fe5",
+        "top": "6a6a482db0f4",
+        "bottom": "6a6a482db0f4"
+      }
+    },
+    {
+      "id": 84,
+      "row": 5,
+      "column": 4,
+      "name": "wall_h_gold_right_4",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "f8e8df310fe5",
+        "right": "67a14d70dc1b",
+        "top": "18b6362b8207",
+        "bottom": "18b6362b8207"
+      }
+    },
+    {
+      "id": 85,
+      "row": 5,
+      "column": 5,
+      "name": "wall_h_gold_top_5",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d12020ce6b69",
+        "right": "d12020ce6b69",
+        "top": "67a14d70dc1b",
+        "bottom": "e401c66a2ead"
+      }
+    },
+    {
+      "id": 86,
+      "row": 5,
+      "column": 6,
+      "name": "wall_h_gold_bottom_6",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "a7c4a42801c4",
+        "right": "a7c4a42801c4",
+        "top": "e401c66a2ead",
+        "bottom": "67a14d70dc1b"
+      }
+    },
+    {
+      "id": 87,
+      "row": 5,
+      "column": 7,
+      "name": "wall_h_red_both_7",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "both",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "67a14d70dc1b",
+        "right": "67a14d70dc1b",
+        "top": "d032098e0bf4",
+        "bottom": "d032098e0bf4"
+      }
+    },
+    {
+      "id": 88,
+      "row": 5,
+      "column": 8,
+      "name": "wall_v_gold_fill_8",
+      "category": "wall",
+      "family": "wall_v",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e401c66a2ead",
+        "right": "e401c66a2ead",
+        "top": "20d0687408e1",
+        "bottom": "20d0687408e1"
+      }
+    },
+    {
+      "id": 89,
+      "row": 5,
+      "column": 9,
+      "name": "wall_v_red_fill_9",
+      "category": "wall",
+      "family": "wall_v",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e401c66a2ead",
+        "right": "e401c66a2ead",
+        "top": "20d0687408e1",
+        "bottom": "20d0687408e1"
+      }
+    },
+    {
+      "id": 90,
+      "row": 5,
+      "column": 10,
+      "name": "wall_v_old_fill_10",
+      "category": "wall",
+      "family": "wall_v",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e401c66a2ead",
+        "right": "e401c66a2ead",
+        "top": "20d0687408e1",
+        "bottom": "20d0687408e1"
+      }
+    },
+    {
+      "id": 91,
+      "row": 5,
+      "column": 11,
+      "name": "wall_v_gold_left_11",
+      "category": "wall",
+      "family": "wall_v",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "67a14d70dc1b",
+        "right": "e401c66a2ead",
+        "top": "c74d7237e7b1",
+        "bottom": "c74d7237e7b1"
+      }
+    },
+    {
+      "id": 92,
+      "row": 5,
+      "column": 12,
+      "name": "wall_v_gold_right_12",
+      "category": "wall",
+      "family": "wall_v",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e401c66a2ead",
+        "right": "67a14d70dc1b",
+        "top": "4b4082eb68a2",
+        "bottom": "4b4082eb68a2"
+      }
+    },
+    {
+      "id": 93,
+      "row": 5,
+      "column": 13,
+      "name": "wall_h_gold_x_13",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "x",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "67a14d70dc1b",
+        "right": "67a14d70dc1b",
+        "top": "67a14d70dc1b",
+        "bottom": "67a14d70dc1b"
+      }
+    },
+    {
+      "id": 94,
+      "row": 5,
+      "column": 14,
+      "name": "wall_v_gold_frame_14",
+      "category": "wall",
+      "family": "wall_v",
+      "part": "frame",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "67a14d70dc1b",
+        "right": "67a14d70dc1b",
+        "top": "67a14d70dc1b",
+        "bottom": "67a14d70dc1b"
+      }
+    },
+    {
+      "id": 95,
+      "row": 5,
+      "column": 15,
+      "name": "wall_h_red_frame_15",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "frame",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "67a14d70dc1b",
+        "right": "67a14d70dc1b",
+        "top": "67a14d70dc1b",
+        "bottom": "67a14d70dc1b"
+      }
+    },
+    {
+      "id": 96,
+      "row": 6,
+      "column": 0,
+      "name": "flat_roof_left_0",
+      "category": "roof",
+      "family": "flat_roof",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "b791b16257c9",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 97,
+      "row": 6,
+      "column": 1,
+      "name": "flat_roof_middle_1",
+      "category": "roof",
+      "family": "flat_roof",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "b791b16257c9",
+        "right": "b791b16257c9",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 98,
+      "row": 6,
+      "column": 2,
+      "name": "flat_roof_middle_2",
+      "category": "roof",
+      "family": "flat_roof",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "b791b16257c9",
+        "right": "b791b16257c9",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 99,
+      "row": 6,
+      "column": 3,
+      "name": "flat_roof_right_3",
+      "category": "roof",
+      "family": "flat_roof",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "b791b16257c9",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 100,
+      "row": 6,
+      "column": 4,
+      "name": "roof_slope_up_low",
+      "category": "roof",
+      "family": "pitched_roof",
+      "slopeProfile": [
+        30,
+        15
+      ],
+      "part": "roof_slope_up_low",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dade51f26e08",
+        "right": "c2aa8f3533d2",
+        "top": "38723a2e5e8a",
+        "bottom": "a1700e237a7d"
+      }
+    },
+    {
+      "id": 101,
+      "row": 6,
+      "column": 5,
+      "name": "roof_slope_up_high",
+      "category": "roof",
+      "family": "pitched_roof",
+      "slopeProfile": [
+        15,
+        0
+      ],
+      "part": "roof_slope_up_high",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "c2aa8f3533d2",
+        "right": "edef6b2342f2",
+        "top": "d86802b6ba36",
+        "bottom": "a1700e237a7d"
+      }
+    },
+    {
+      "id": 102,
+      "row": 6,
+      "column": 6,
+      "name": "roof_slope_down_high",
+      "category": "roof",
+      "family": "pitched_roof",
+      "slopeProfile": [
+        0,
+        15
+      ],
+      "part": "roof_slope_down_high",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "edef6b2342f2",
+        "right": "c2aa8f3533d2",
+        "top": "03bfbc54f287",
+        "bottom": "a1700e237a7d"
+      }
+    },
+    {
+      "id": 103,
+      "row": 6,
+      "column": 7,
+      "name": "roof_slope_down_low",
+      "category": "roof",
+      "family": "pitched_roof",
+      "slopeProfile": [
+        15,
+        30
+      ],
+      "part": "roof_slope_down_low",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "c2aa8f3533d2",
+        "right": "dade51f26e08",
+        "top": "38723a2e5e8a",
+        "bottom": "a1700e237a7d"
+      }
+    },
+    {
+      "id": 104,
+      "row": 6,
+      "column": 8,
+      "name": "roof_eave_left",
+      "category": "roof",
+      "family": "pitched_roof",
+      "slopeProfile": [
+        30,
+        15
+      ],
+      "part": "roof_eave_left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "c2aa8f3533d2",
+        "top": "38723a2e5e8a",
+        "bottom": "021b20d11ec5"
+      }
+    },
+    {
+      "id": 105,
+      "row": 6,
+      "column": 9,
+      "name": "roof_eave_right",
+      "category": "roof",
+      "family": "pitched_roof",
+      "slopeProfile": [
+        15,
+        30
+      ],
+      "part": "roof_eave_right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "c2aa8f3533d2",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "c11afa3c3af9"
+      }
+    },
+    {
+      "id": 106,
+      "row": 6,
+      "column": 10,
+      "name": "roof_ridge_peak",
+      "category": "roof",
+      "family": "pitched_roof",
+      "slopeProfile": [
+        15,
+        15
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "c2aa8f3533d2",
+        "right": "c2aa8f3533d2",
+        "top": "8578c5c042ba",
+        "bottom": "a1700e237a7d"
+      }
+    },
+    {
+      "id": 107,
+      "row": 6,
+      "column": 11,
+      "name": "roof_shingle_fill_1",
+      "category": "roof",
+      "family": "roof_fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "7709fd4e2fab",
+        "right": "7709fd4e2fab",
+        "top": "a1700e237a7d",
+        "bottom": "a1700e237a7d"
+      }
+    },
+    {
+      "id": 108,
+      "row": 6,
+      "column": 12,
+      "name": "roof_shingle_fill_2",
+      "category": "roof",
+      "family": "roof_fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "7709fd4e2fab",
+        "right": "7709fd4e2fab",
+        "top": "a1700e237a7d",
+        "bottom": "a1700e237a7d"
+      }
+    },
+    {
+      "id": 109,
+      "row": 6,
+      "column": 13,
+      "name": "gable_fascia_up",
+      "category": "roof_trim",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "6d97e3b02251",
+        "right": "d7d26c52b910",
+        "top": "38723a2e5e8a",
+        "bottom": "40719d1da157"
+      }
+    },
+    {
+      "id": 110,
+      "row": 6,
+      "column": 14,
+      "name": "gable_fascia_down",
+      "category": "roof_trim",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d7d26c52b910",
+        "right": "6d97e3b02251",
+        "top": "38723a2e5e8a",
+        "bottom": "fe35e3fd8c0e"
+      }
+    },
+    {
+      "id": 111,
+      "row": 6,
+      "column": 15,
+      "name": "roof_ridge_fascia",
+      "category": "roof",
+      "family": "flat_roof",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "b791b16257c9",
+        "right": "b791b16257c9",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 112,
+      "row": 7,
+      "column": 0,
+      "name": "weathered_floor_left_0",
+      "category": "floor",
+      "family": "deck",
+      "part": "left",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "8e098d66ad8b",
+        "top": "3837bee11385",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 113,
+      "row": 7,
+      "column": 1,
+      "name": "weathered_floor_middle_1",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "4b5645a9f653",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 114,
+      "row": 7,
+      "column": 2,
+      "name": "weathered_floor_middle_2",
+      "category": "floor",
+      "family": "deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "8e098d66ad8b",
+        "top": "4b5645a9f653",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 115,
+      "row": 7,
+      "column": 3,
+      "name": "weathered_floor_right_3",
+      "category": "floor",
+      "family": "deck",
+      "part": "right",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 0
+      },
+      "edgeProfiles": {
+        "left": "8e098d66ad8b",
+        "right": "38723a2e5e8a",
+        "top": "172b09a12e0e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 116,
+      "row": 7,
+      "column": 4,
+      "name": "suspended_platform_left_0",
+      "category": "suspended_platform",
+      "family": "hanging_deck",
+      "part": "left",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 22
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3e07f8172513",
+        "top": "2e51958b84bf",
+        "bottom": "62a38e2e226d"
+      }
+    },
+    {
+      "id": 117,
+      "row": 7,
+      "column": 5,
+      "name": "suspended_platform_middle_1",
+      "category": "suspended_platform",
+      "family": "hanging_deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 22
+      },
+      "edgeProfiles": {
+        "left": "3e07f8172513",
+        "right": "3e07f8172513",
+        "top": "38723a2e5e8a",
+        "bottom": "b107238ecfef"
+      }
+    },
+    {
+      "id": 118,
+      "row": 7,
+      "column": 6,
+      "name": "suspended_platform_middle_2",
+      "category": "suspended_platform",
+      "family": "hanging_deck",
+      "part": "middle",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 22
+      },
+      "edgeProfiles": {
+        "left": "3e07f8172513",
+        "right": "3e07f8172513",
+        "top": "cdd0a8963d85",
+        "bottom": "b107238ecfef"
+      }
+    },
+    {
+      "id": 119,
+      "row": 7,
+      "column": 7,
+      "name": "suspended_platform_right_3",
+      "category": "suspended_platform",
+      "family": "hanging_deck",
+      "part": "right",
+      "collision": {
+        "type": "oneWay",
+        "surfaceY": 22
+      },
+      "edgeProfiles": {
+        "left": "3e07f8172513",
+        "right": "38723a2e5e8a",
+        "top": "af9b42f3bffb",
+        "bottom": "8e3bf696d55d"
+      }
+    },
+    {
+      "id": 120,
+      "row": 7,
+      "column": 8,
+      "name": "suspension_rope_weathered",
+      "category": "rope",
+      "family": "vertical_rope",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "f470c1cd5943",
+        "bottom": "f470c1cd5943"
+      }
+    },
+    {
+      "id": 121,
+      "row": 7,
+      "column": 9,
+      "name": "suspension_anchor_reinforced",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "3cb64f6885bb",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 122,
+      "row": 7,
+      "column": 10,
+      "name": "timber_t_joint",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dd01342d8f37",
+        "right": "dd01342d8f37",
+        "top": "38723a2e5e8a",
+        "bottom": "44cea2958a8e"
+      }
+    },
+    {
+      "id": 123,
+      "row": 7,
+      "column": 11,
+      "name": "timber_cross_joint",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "dd01342d8f37",
+        "right": "dd01342d8f37",
+        "top": "44cea2958a8e",
+        "bottom": "44cea2958a8e"
+      }
+    },
+    {
+      "id": 124,
+      "row": 7,
+      "column": 12,
+      "name": "timber_corner_joint",
+      "category": "connector",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "dd01342d8f37",
+        "top": "38723a2e5e8a",
+        "bottom": "44cea2958a8e"
+      }
+    },
+    {
+      "id": 125,
+      "row": 7,
+      "column": 13,
+      "name": "weathered_panel",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "f8e8df310fe5",
+        "right": "f8e8df310fe5",
+        "top": "e401c66a2ead",
+        "bottom": "e401c66a2ead"
+      }
+    },
+    {
+      "id": 126,
+      "row": 7,
+      "column": 14,
+      "name": "mossy_wall_panel",
+      "category": "wall",
+      "family": "wall_h",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "f8e8df310fe5",
+        "right": "f8e8df310fe5",
+        "top": "e401c66a2ead",
+        "bottom": "e401c66a2ead"
+      }
+    }
+  ],
+  "unusedCells": [
+    15,
+    79,
+    127
+  ]
+}

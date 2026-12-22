@@ -1,0 +1,3342 @@
+{
+  "columns": 16,
+  "image": "../assets/terrain/corgi-village-construction-tileset.png",
+  "imageheight": 256,
+  "imagewidth": 512,
+  "margin": 0,
+  "name": "village_construction",
+  "spacing": 0,
+  "tilecount": 128,
+  "tileheight": 32,
+  "tilewidth": 32,
+  "type": "tileset",
+  "tiledversion": "1.10.2",
+  "version": "1.10",
+  "tiles": [
+    {
+      "id": 0,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "solo"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "solo"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "beam"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "beam_h10"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "beam"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "beam_h10"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "beam"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "beam_h10"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "column"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "column_v10"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "top"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "column"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "column_v10"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "column"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "column_v10"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "bottom"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "column"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "column_v16"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "top"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "column"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "column_v16"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "column"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "column_v16"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "bottom"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "support"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "support"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "support"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "support"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_bridge"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "solo"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge_transition"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "bridge_adapter"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "bridge_transition"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "bridge_adapter"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_wide"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "top"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 27
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_wide"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 27
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_wide"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 27
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_wide"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 27
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_wide"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "bottom"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 27
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_wide"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "solo"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 27
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_narrow"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "top"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 9
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 23
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_narrow"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 9
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 23
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "ladder"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "ladder_narrow"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "bottom"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "climb"
+        },
+        {
+          "name": "collisionBoundsLeft",
+          "type": "int",
+          "value": 9
+        },
+        {
+          "name": "collisionBoundsTop",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "collisionBoundsRight",
+          "type": "int",
+          "value": 23
+        },
+        {
+          "name": "collisionBoundsBottom",
+          "type": "int",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "stairs"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "stairs_45"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "steps"
+        },
+        {
+          "name": "collisionStepWidth",
+          "type": "int",
+          "value": 4
+        },
+        {
+          "name": "collisionSurfaceYs",
+          "type": "string",
+          "value": "28,24,20,16,12,8,4,0"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "stairs"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "stairs_45"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "steps"
+        },
+        {
+          "name": "collisionStepWidth",
+          "type": "int",
+          "value": 4
+        },
+        {
+          "name": "collisionSurfaceYs",
+          "type": "string",
+          "value": "0,4,8,12,16,20,24,28"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "stairs"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "stairs_45"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "steps"
+        },
+        {
+          "name": "collisionStepWidth",
+          "type": "int",
+          "value": 4
+        },
+        {
+          "name": "collisionSurfaceYs",
+          "type": "string",
+          "value": "28,24,20,16,12,8,4,0"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "stairs"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "stairs_45"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "steps"
+        },
+        {
+          "name": "collisionStepWidth",
+          "type": "int",
+          "value": 4
+        },
+        {
+          "name": "collisionSurfaceYs",
+          "type": "string",
+          "value": "0,4,8,12,16,20,24,28"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "landing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "landing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "landing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wood_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wood_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wood_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wood_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wood_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wood_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "solo"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "rope_fence"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "solo"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "railing"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "top"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "bottom"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "both"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_v"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_v"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_v"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_v"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_v"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "x"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_v"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "frame"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "frame"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "flat_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "flat_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "flat_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "flat_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "pitched_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "roof_slope_up_low"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "pitched_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "roof_slope_up_high"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "pitched_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "roof_slope_down_high"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "pitched_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "roof_slope_down_low"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "pitched_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "roof_eave_left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "pitched_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "roof_eave_right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "pitched_roof"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "roof_fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "roof_fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof_trim"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof_trim"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "roof"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "flat_roof"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "floor"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "suspended_platform"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "hanging_deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "left"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 22
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "suspended_platform"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "hanging_deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 22
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "suspended_platform"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "hanging_deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "middle"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 22
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "suspended_platform"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "hanging_deck"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "right"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "oneWay"
+        },
+        {
+          "name": "collisionSurfaceY",
+          "type": "int",
+          "value": 22
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "rope"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "vertical_rope"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "connector"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "properties": [
+        {
+          "name": "category",
+          "type": "string",
+          "value": "wall"
+        },
+        {
+          "name": "family",
+          "type": "string",
+          "value": "wall_h"
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "value": "fill"
+        },
+        {
+          "name": "collisionType",
+          "type": "string",
+          "value": "none"
+        }
+      ]
+    }
+  ]
+}
