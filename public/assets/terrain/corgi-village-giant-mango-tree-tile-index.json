@@ -1,0 +1,2513 @@
+{
+  "image": "Corgi_Village_Giant_Mango_Tree_Tileset.png",
+  "tileWidth": 32,
+  "tileHeight": 32,
+  "columns": 16,
+  "rows": 8,
+  "imageWidth": 512,
+  "imageHeight": 256,
+  "margin": 0,
+  "spacing": 0,
+  "indexing": "Local spritesheet frame or Tiled tileset index = row*16 + column. Global Tiled GID = firstgid + local ID.",
+  "notes": [
+    "Build arbitrarily wide trunks from left + as many middle tiles as desired + right; stack same-width-inset top/bottom profiles or use widening/narrowing transitions. Trunk side junctions retain the trunk top/bottom profile while attaching the main horizontal bough.",
+    "Match branch profiles at shared adjacent tile edges. Use low, main, and high branch sections to form rises, dips and curved limbs. Decorative branches are not automatically solid.",
+    "Canopy interior, outer-edge and corner tiles are designed for modular construction. Use rounded canopy lobes (94 and 95) along corners and exposed edges to soften the silhouette, and botanical overlays, mangoes, vines and epiphytes on separate layers. Wide hollow IDs 77 and 78 belong next to each other.",
+    "Compare opposing edgeProfiles for pixel-identical RGBA join strips. Physics/collisions are advisory and must be implemented in Phaser or Tiled."
+  ],
+  "families": {
+    "trunk": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      75,
+      76
+    ],
+    "branch_main": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      47
+    ],
+    "trunk_branch_junction": [
+      43,
+      44,
+      45,
+      46
+    ],
+    "branch_profiles": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "root_base": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "exposed_root": [
+      70,
+      71,
+      72,
+      73
+    ],
+    "wide_hollow_pair": [
+      77,
+      78
+    ],
+    "canopy": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "vine": [
+      116,
+      117,
+      118,
+      119
+    ]
+  },
+  "tiles": [
+    {
+      "id": 0,
+      "row": 0,
+      "column": 0,
+      "name": "trunk_left_standard_0",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "left",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f8ecdb08b64",
+        "top": "2b4e38f9b37c",
+        "bottom": "2b4e38f9b37c"
+      }
+    },
+    {
+      "id": 1,
+      "row": 0,
+      "column": 1,
+      "name": "trunk_middle_standard_1",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "column": 2,
+      "name": "trunk_middle_standard_2",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 3,
+      "row": 0,
+      "column": 3,
+      "name": "trunk_middle_standard_3",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 4,
+      "row": 0,
+      "column": 4,
+      "name": "trunk_middle_standard_4",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 5,
+      "row": 0,
+      "column": 5,
+      "name": "trunk_middle_standard_5",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 6,
+      "row": 0,
+      "column": 6,
+      "name": "trunk_right_standard_6",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "right",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "38723a2e5e8a",
+        "top": "7c854a14df1a",
+        "bottom": "7c854a14df1a"
+      }
+    },
+    {
+      "id": 7,
+      "row": 0,
+      "column": 7,
+      "name": "trunk_narrow_standard_7",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "narrow",
+      "topWidthInset": 7,
+      "bottomWidthInset": 7,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "12265d60195e",
+        "bottom": "12265d60195e"
+      }
+    },
+    {
+      "id": 8,
+      "row": 0,
+      "column": 8,
+      "name": "trunk_left_standard_8",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "left",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f8ecdb08b64",
+        "top": "2b4e38f9b37c",
+        "bottom": "2b4e38f9b37c"
+      }
+    },
+    {
+      "id": 9,
+      "row": 0,
+      "column": 9,
+      "name": "trunk_middle_standard_9",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 10,
+      "row": 0,
+      "column": 10,
+      "name": "trunk_middle_standard_10",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 11,
+      "row": 0,
+      "column": 11,
+      "name": "trunk_middle_standard_11",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 12,
+      "row": 0,
+      "column": 12,
+      "name": "trunk_middle_standard_12",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "scar",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 13,
+      "row": 0,
+      "column": 13,
+      "name": "trunk_right_standard_13",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "right",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "38723a2e5e8a",
+        "top": "7c854a14df1a",
+        "bottom": "7c854a14df1a"
+      }
+    },
+    {
+      "id": 14,
+      "row": 0,
+      "column": 14,
+      "name": "trunk_left_wide_14",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "left",
+      "topWidthInset": 3,
+      "bottomWidthInset": 3,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f8ecdb08b64",
+        "top": "d140c6e9161d",
+        "bottom": "d140c6e9161d"
+      }
+    },
+    {
+      "id": 15,
+      "row": 0,
+      "column": 15,
+      "name": "trunk_right_wide_15",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "right",
+      "topWidthInset": 3,
+      "bottomWidthInset": 3,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "38723a2e5e8a",
+        "top": "573810addc08",
+        "bottom": "573810addc08"
+      }
+    },
+    {
+      "id": 16,
+      "row": 1,
+      "column": 0,
+      "name": "trunk_left_normal_3_to_3_0",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "left",
+      "topWidthInset": 3,
+      "bottomWidthInset": 3,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f8ecdb08b64",
+        "top": "d140c6e9161d",
+        "bottom": "d140c6e9161d"
+      }
+    },
+    {
+      "id": 17,
+      "row": 1,
+      "column": 1,
+      "name": "trunk_middle_normal_8_to_8_1",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 18,
+      "row": 1,
+      "column": 2,
+      "name": "trunk_middle_normal_8_to_8_2",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 19,
+      "row": 1,
+      "column": 3,
+      "name": "trunk_middle_weathered_8_to_8_3",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "weathered",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 20,
+      "row": 1,
+      "column": 4,
+      "name": "trunk_middle_normal_8_to_8_4",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 21,
+      "row": 1,
+      "column": 5,
+      "name": "trunk_right_normal_3_to_3_5",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "right",
+      "topWidthInset": 3,
+      "bottomWidthInset": 3,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "38723a2e5e8a",
+        "top": "573810addc08",
+        "bottom": "573810addc08"
+      }
+    },
+    {
+      "id": 22,
+      "row": 1,
+      "column": 6,
+      "name": "trunk_narrow_normal_7_to_7_6",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "narrow",
+      "topWidthInset": 7,
+      "bottomWidthInset": 7,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "12265d60195e",
+        "bottom": "12265d60195e"
+      }
+    },
+    {
+      "id": 23,
+      "row": 1,
+      "column": 7,
+      "name": "trunk_narrow_moss_7_to_7_7",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "narrow",
+      "topWidthInset": 7,
+      "bottomWidthInset": 7,
+      "style": "moss",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "12265d60195e",
+        "bottom": "12265d60195e"
+      }
+    },
+    {
+      "id": 24,
+      "row": 1,
+      "column": 8,
+      "name": "trunk_left_moss_8_to_8_8",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "left",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "moss",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f8ecdb08b64",
+        "top": "2b4e38f9b37c",
+        "bottom": "2b4e38f9b37c"
+      }
+    },
+    {
+      "id": 25,
+      "row": 1,
+      "column": 9,
+      "name": "trunk_middle_moss_8_to_8_9",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "moss",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 26,
+      "row": 1,
+      "column": 10,
+      "name": "trunk_right_moss_8_to_8_10",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "right",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "moss",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "38723a2e5e8a",
+        "top": "7c854a14df1a",
+        "bottom": "7c854a14df1a"
+      }
+    },
+    {
+      "id": 27,
+      "row": 1,
+      "column": 11,
+      "name": "trunk_middle_scar_8_to_8_11",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "middle",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "style": "scar",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 28,
+      "row": 1,
+      "column": 12,
+      "name": "trunk_left_normal_8_to_3_12",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "left",
+      "topWidthInset": 8,
+      "bottomWidthInset": 3,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f8ecdb08b64",
+        "top": "2b4e38f9b37c",
+        "bottom": "d140c6e9161d"
+      }
+    },
+    {
+      "id": 29,
+      "row": 1,
+      "column": 13,
+      "name": "trunk_right_normal_8_to_3_13",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "right",
+      "topWidthInset": 8,
+      "bottomWidthInset": 3,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "38723a2e5e8a",
+        "top": "7c854a14df1a",
+        "bottom": "573810addc08"
+      }
+    },
+    {
+      "id": 30,
+      "row": 1,
+      "column": 14,
+      "name": "trunk_left_normal_3_to_8_14",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "left",
+      "topWidthInset": 3,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f8ecdb08b64",
+        "top": "d140c6e9161d",
+        "bottom": "2b4e38f9b37c"
+      }
+    },
+    {
+      "id": 31,
+      "row": 1,
+      "column": 15,
+      "name": "trunk_right_normal_3_to_8_15",
+      "category": "trunk",
+      "family": "trunk",
+      "part": "right",
+      "topWidthInset": 3,
+      "bottomWidthInset": 8,
+      "style": "normal",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "38723a2e5e8a",
+        "top": "573810addc08",
+        "bottom": "7c854a14df1a"
+      }
+    },
+    {
+      "id": 32,
+      "row": 2,
+      "column": 0,
+      "name": "branch_horizontal_left_tip_bark_0",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "left_tip",
+      "leftProfile": null,
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 33,
+      "row": 2,
+      "column": 1,
+      "name": "branch_horizontal_middle_bark_1",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 34,
+      "row": 2,
+      "column": 2,
+      "name": "branch_horizontal_middle_bark_2",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 35,
+      "row": 2,
+      "column": 3,
+      "name": "branch_horizontal_middle_bark_3",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 36,
+      "row": 2,
+      "column": 4,
+      "name": "branch_horizontal_middle_bark_4",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 37,
+      "row": 2,
+      "column": 5,
+      "name": "branch_horizontal_right_tip_bark_5",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "right_tip",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": null,
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 38,
+      "row": 2,
+      "column": 6,
+      "name": "branch_horizontal_left_tip_moss_6",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "left_tip",
+      "leftProfile": null,
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 39,
+      "row": 2,
+      "column": 7,
+      "name": "branch_horizontal_middle_moss_7",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 40,
+      "row": 2,
+      "column": 8,
+      "name": "branch_horizontal_middle_moss_8",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 41,
+      "row": 2,
+      "column": 9,
+      "name": "branch_horizontal_middle_moss_9",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 42,
+      "row": 2,
+      "column": 10,
+      "name": "branch_horizontal_right_tip_moss_10",
+      "category": "branch",
+      "family": "branch_main",
+      "part": "right_tip",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": null,
+      "collision": {
+        "type": "optional_support",
+        "nominalSurfaceY": 5
+      },
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 43,
+      "row": 2,
+      "column": 11,
+      "name": "trunk_left_branch_junction_8",
+      "category": "junction",
+      "family": "trunk_branch_junction",
+      "part": "left",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "branchOut": "left",
+      "branchProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "3f8ecdb08b64",
+        "top": "2b4e38f9b37c",
+        "bottom": "2b4e38f9b37c"
+      }
+    },
+    {
+      "id": 44,
+      "row": 2,
+      "column": 12,
+      "name": "trunk_right_branch_junction_8",
+      "category": "junction",
+      "family": "trunk_branch_junction",
+      "part": "right",
+      "topWidthInset": 8,
+      "bottomWidthInset": 8,
+      "branchOut": "right",
+      "branchProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "267f71d4de49",
+        "top": "7c854a14df1a",
+        "bottom": "7c854a14df1a"
+      }
+    },
+    {
+      "id": 45,
+      "row": 2,
+      "column": 13,
+      "name": "trunk_left_branch_junction_3",
+      "category": "junction",
+      "family": "trunk_branch_junction",
+      "part": "left",
+      "topWidthInset": 3,
+      "bottomWidthInset": 3,
+      "branchOut": "left",
+      "branchProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "3f8ecdb08b64",
+        "top": "d140c6e9161d",
+        "bottom": "d140c6e9161d"
+      }
+    },
+    {
+      "id": 46,
+      "row": 2,
+      "column": 14,
+      "name": "trunk_right_branch_junction_3",
+      "category": "junction",
+      "family": "trunk_branch_junction",
+      "part": "right",
+      "topWidthInset": 3,
+      "bottomWidthInset": 3,
+      "branchOut": "right",
+      "branchProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "267f71d4de49",
+        "top": "573810addc08",
+        "bottom": "573810addc08"
+      }
+    },
+    {
+      "id": 47,
+      "row": 2,
+      "column": 15,
+      "name": "branch_upward_fork",
+      "category": "junction",
+      "family": "branch_main",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "dc7bd31ef2c1",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 48,
+      "row": 3,
+      "column": 0,
+      "name": "branch_rise_low_to_main",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        12,
+        31
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "a8d652254a1e",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "1de2f4bbbeb1"
+      }
+    },
+    {
+      "id": 49,
+      "row": 3,
+      "column": 1,
+      "name": "branch_rise_main_to_high",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        0,
+        19
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "e6ac1458aadb",
+        "top": "f569647760b3",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 50,
+      "row": 3,
+      "column": 2,
+      "name": "branch_fall_high_to_main",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        0,
+        19
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e6ac1458aadb",
+        "right": "267f71d4de49",
+        "top": "3f0609b823b6",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 51,
+      "row": 3,
+      "column": 3,
+      "name": "branch_fall_main_to_low",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        12,
+        31
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "a8d652254a1e",
+        "top": "38723a2e5e8a",
+        "bottom": "04382ca25162"
+      }
+    },
+    {
+      "id": 52,
+      "row": 3,
+      "column": 4,
+      "name": "branch_high_middle",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        0,
+        19
+      ],
+      "rightProfile": [
+        0,
+        19
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e6ac1458aadb",
+        "right": "e6ac1458aadb",
+        "top": "ab94c43c5dd9",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 53,
+      "row": 3,
+      "column": 5,
+      "name": "branch_low_middle",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        12,
+        31
+      ],
+      "rightProfile": [
+        12,
+        31
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "a8d652254a1e",
+        "right": "a8d652254a1e",
+        "top": "38723a2e5e8a",
+        "bottom": "82f63a90658b"
+      }
+    },
+    {
+      "id": 54,
+      "row": 3,
+      "column": 6,
+      "name": "branch_high_left_tip",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "left_tip",
+      "leftProfile": null,
+      "rightProfile": [
+        0,
+        19
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "e6ac1458aadb",
+        "top": "625ce8ec1b0e",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 55,
+      "row": 3,
+      "column": 7,
+      "name": "branch_high_right_tip",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "right_tip",
+      "leftProfile": [
+        0,
+        19
+      ],
+      "rightProfile": null,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e6ac1458aadb",
+        "right": "38723a2e5e8a",
+        "top": "66a4d50ab730",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 56,
+      "row": 3,
+      "column": 8,
+      "name": "branch_low_left_tip",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "left_tip",
+      "leftProfile": null,
+      "rightProfile": [
+        12,
+        31
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "a8d652254a1e",
+        "top": "38723a2e5e8a",
+        "bottom": "7127c6fdbf82"
+      }
+    },
+    {
+      "id": 57,
+      "row": 3,
+      "column": 9,
+      "name": "branch_low_right_tip",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "right_tip",
+      "leftProfile": [
+        12,
+        31
+      ],
+      "rightProfile": null,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "a8d652254a1e",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "86210a364bba"
+      }
+    },
+    {
+      "id": 58,
+      "row": 3,
+      "column": 10,
+      "name": "branch_curved_up",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 59,
+      "row": 3,
+      "column": 11,
+      "name": "branch_curved_down",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "267f71d4de49",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 60,
+      "row": 3,
+      "column": 12,
+      "name": "branch_rise_moss",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        5,
+        26
+      ],
+      "rightProfile": [
+        0,
+        19
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "267f71d4de49",
+        "right": "e6ac1458aadb",
+        "top": "f569647760b3",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 61,
+      "row": 3,
+      "column": 13,
+      "name": "branch_fall_moss",
+      "category": "branch",
+      "family": "branch_profiles",
+      "part": "middle",
+      "leftProfile": [
+        0,
+        19
+      ],
+      "rightProfile": [
+        5,
+        26
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "e6ac1458aadb",
+        "right": "267f71d4de49",
+        "top": "fdc474991d76",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 62,
+      "row": 3,
+      "column": 14,
+      "name": "branch_diagonal_offshoot_up",
+      "category": "branch_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "7d73d9a3c939",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "9eb4316e34be"
+      }
+    },
+    {
+      "id": 63,
+      "row": 3,
+      "column": 15,
+      "name": "branch_diagonal_offshoot_down",
+      "category": "branch_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "bf8f2ab24f49",
+        "top": "38723a2e5e8a",
+        "bottom": "d709c9fc047f"
+      }
+    },
+    {
+      "id": 64,
+      "row": 4,
+      "column": 0,
+      "name": "root_flare_left_8_0",
+      "category": "root_base",
+      "family": "root_base",
+      "part": "left",
+      "topWidthInset": 8,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "fe76d0fb4755",
+        "right": "8563fcd3900a",
+        "top": "2b4e38f9b37c",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 65,
+      "row": 4,
+      "column": 1,
+      "name": "root_flare_middle_8_1",
+      "category": "root_base",
+      "family": "root_base",
+      "part": "middle",
+      "topWidthInset": 8,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "8563fcd3900a",
+        "right": "8563fcd3900a",
+        "top": "1c56f7fd9868",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 66,
+      "row": 4,
+      "column": 2,
+      "name": "root_flare_middle_8_2",
+      "category": "root_base",
+      "family": "root_base",
+      "part": "middle",
+      "topWidthInset": 8,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "8563fcd3900a",
+        "right": "8563fcd3900a",
+        "top": "1c56f7fd9868",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 67,
+      "row": 4,
+      "column": 3,
+      "name": "root_flare_right_8_3",
+      "category": "root_base",
+      "family": "root_base",
+      "part": "right",
+      "topWidthInset": 8,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "8563fcd3900a",
+        "right": "fe76d0fb4755",
+        "top": "7c854a14df1a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 68,
+      "row": 4,
+      "column": 4,
+      "name": "root_flare_left_3_4",
+      "category": "root_base",
+      "family": "root_base",
+      "part": "left",
+      "topWidthInset": 3,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "fe76d0fb4755",
+        "right": "8563fcd3900a",
+        "top": "d140c6e9161d",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 69,
+      "row": 4,
+      "column": 5,
+      "name": "root_flare_right_3_5",
+      "category": "root_base",
+      "family": "root_base",
+      "part": "right",
+      "topWidthInset": 3,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "8563fcd3900a",
+        "right": "fe76d0fb4755",
+        "top": "573810addc08",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 70,
+      "row": 4,
+      "column": 6,
+      "name": "exposed_root_left_tip_0",
+      "category": "root",
+      "family": "exposed_root",
+      "part": "left_tip",
+      "leftProfile": null,
+      "rightProfile": [
+        21,
+        30
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "fe76d0fb4755",
+        "top": "38723a2e5e8a",
+        "bottom": "c5f2aaa3f4a7"
+      }
+    },
+    {
+      "id": 71,
+      "row": 4,
+      "column": 7,
+      "name": "exposed_root_middle_1",
+      "category": "root",
+      "family": "exposed_root",
+      "part": "middle",
+      "leftProfile": [
+        21,
+        30
+      ],
+      "rightProfile": [
+        21,
+        30
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "fe76d0fb4755",
+        "right": "fe76d0fb4755",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 72,
+      "row": 4,
+      "column": 8,
+      "name": "exposed_root_right_tip_2",
+      "category": "root",
+      "family": "exposed_root",
+      "part": "right_tip",
+      "leftProfile": [
+        21,
+        30
+      ],
+      "rightProfile": null,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "fe76d0fb4755",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "67c5f2a3fd58"
+      }
+    },
+    {
+      "id": 73,
+      "row": 4,
+      "column": 9,
+      "name": "exposed_root_middle_3",
+      "category": "root",
+      "family": "exposed_root",
+      "part": "middle",
+      "leftProfile": [
+        21,
+        30
+      ],
+      "rightProfile": [
+        21,
+        30
+      ],
+      "collision": null,
+      "edgeProfiles": {
+        "left": "fe76d0fb4755",
+        "right": "fe76d0fb4755",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 74,
+      "row": 4,
+      "column": 10,
+      "name": "exposed_arching_root",
+      "category": "root_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "a58b88a072d6",
+        "top": "38723a2e5e8a",
+        "bottom": "6c99efe08f73"
+      }
+    },
+    {
+      "id": 75,
+      "row": 4,
+      "column": 11,
+      "name": "trunk_hollow_small",
+      "category": "hollow",
+      "family": "trunk",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 76,
+      "row": 4,
+      "column": 12,
+      "name": "trunk_hollow_alt",
+      "category": "hollow",
+      "family": "trunk",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 77,
+      "row": 4,
+      "column": 13,
+      "name": "trunk_hollow_wide_left",
+      "category": "hollow",
+      "family": "wide_hollow_pair",
+      "part": "left",
+      "companionId": 78,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f8ecdb08b64",
+        "right": "4dd1fd5bbb47",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 78,
+      "row": 4,
+      "column": 14,
+      "name": "trunk_hollow_wide_right",
+      "category": "hollow",
+      "family": "wide_hollow_pair",
+      "part": "right",
+      "companionId": 77,
+      "collision": null,
+      "edgeProfiles": {
+        "left": "4dd1fd5bbb47",
+        "right": "3f8ecdb08b64",
+        "top": "1c56f7fd9868",
+        "bottom": "1c56f7fd9868"
+      }
+    },
+    {
+      "id": 80,
+      "row": 5,
+      "column": 0,
+      "name": "canopy_fill_0",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "3f4862d048b6",
+        "top": "bb802d4ec677",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 81,
+      "row": 5,
+      "column": 1,
+      "name": "canopy_fill_1",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "3f4862d048b6",
+        "top": "bb802d4ec677",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 82,
+      "row": 5,
+      "column": 2,
+      "name": "canopy_fill_2",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "3f4862d048b6",
+        "top": "bb802d4ec677",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 83,
+      "row": 5,
+      "column": 3,
+      "name": "canopy_fill_3",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "fill",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "3f4862d048b6",
+        "top": "bb802d4ec677",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 84,
+      "row": 5,
+      "column": 4,
+      "name": "canopy_top_4",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "1514d39f2353",
+        "right": "1514d39f2353",
+        "top": "38723a2e5e8a",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 85,
+      "row": 5,
+      "column": 5,
+      "name": "canopy_top_5",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "1514d39f2353",
+        "right": "1514d39f2353",
+        "top": "38723a2e5e8a",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 86,
+      "row": 5,
+      "column": 6,
+      "name": "canopy_top_6",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "1514d39f2353",
+        "right": "1514d39f2353",
+        "top": "38723a2e5e8a",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 87,
+      "row": 5,
+      "column": 7,
+      "name": "canopy_bottom_7",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d67058cbe966",
+        "right": "d67058cbe966",
+        "top": "bb802d4ec677",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 88,
+      "row": 5,
+      "column": 8,
+      "name": "canopy_bottom_8",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d67058cbe966",
+        "right": "d67058cbe966",
+        "top": "bb802d4ec677",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 89,
+      "row": 5,
+      "column": 9,
+      "name": "canopy_bottom_9",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d67058cbe966",
+        "right": "d67058cbe966",
+        "top": "bb802d4ec677",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 90,
+      "row": 5,
+      "column": 10,
+      "name": "canopy_left_10",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f4862d048b6",
+        "top": "4112ec2d37b8",
+        "bottom": "4112ec2d37b8"
+      }
+    },
+    {
+      "id": 91,
+      "row": 5,
+      "column": 11,
+      "name": "canopy_left_11",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f4862d048b6",
+        "top": "4112ec2d37b8",
+        "bottom": "4112ec2d37b8"
+      }
+    },
+    {
+      "id": 92,
+      "row": 5,
+      "column": 12,
+      "name": "canopy_right_12",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "38723a2e5e8a",
+        "top": "267a7f284f97",
+        "bottom": "267a7f284f97"
+      }
+    },
+    {
+      "id": 93,
+      "row": 5,
+      "column": 13,
+      "name": "canopy_right_13",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "38723a2e5e8a",
+        "top": "267a7f284f97",
+        "bottom": "267a7f284f97"
+      }
+    },
+    {
+      "id": 94,
+      "row": 5,
+      "column": 14,
+      "name": "canopy_rounded_lobe_sunlit",
+      "category": "foliage_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 95,
+      "row": 5,
+      "column": 15,
+      "name": "canopy_rounded_lobe_shadow",
+      "category": "foliage_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 96,
+      "row": 6,
+      "column": 0,
+      "name": "canopy_top_left_0",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top_left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "1514d39f2353",
+        "top": "38723a2e5e8a",
+        "bottom": "4112ec2d37b8"
+      }
+    },
+    {
+      "id": 97,
+      "row": 6,
+      "column": 1,
+      "name": "canopy_top_right_1",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top_right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "1514d39f2353",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "267a7f284f97"
+      }
+    },
+    {
+      "id": 98,
+      "row": 6,
+      "column": 2,
+      "name": "canopy_bottom_left_2",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom_left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "d67058cbe966",
+        "top": "4112ec2d37b8",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 99,
+      "row": 6,
+      "column": 3,
+      "name": "canopy_bottom_right_3",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom_right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d67058cbe966",
+        "right": "38723a2e5e8a",
+        "top": "267a7f284f97",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 100,
+      "row": 6,
+      "column": 4,
+      "name": "canopy_top_left_4",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top_left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "1514d39f2353",
+        "top": "38723a2e5e8a",
+        "bottom": "4112ec2d37b8"
+      }
+    },
+    {
+      "id": 101,
+      "row": 6,
+      "column": 5,
+      "name": "canopy_top_right_5",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top_right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "1514d39f2353",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "267a7f284f97"
+      }
+    },
+    {
+      "id": 102,
+      "row": 6,
+      "column": 6,
+      "name": "canopy_bottom_left_6",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom_left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "d67058cbe966",
+        "top": "4112ec2d37b8",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 103,
+      "row": 6,
+      "column": 7,
+      "name": "canopy_bottom_right_7",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom_right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d67058cbe966",
+        "right": "38723a2e5e8a",
+        "top": "267a7f284f97",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 104,
+      "row": 6,
+      "column": 8,
+      "name": "canopy_inner_tl_8",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "inner_tl",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "1514d39f2353",
+        "right": "3f4862d048b6",
+        "top": "4112ec2d37b8",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 105,
+      "row": 6,
+      "column": 9,
+      "name": "canopy_inner_tr_9",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "inner_tr",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "1514d39f2353",
+        "top": "267a7f284f97",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 106,
+      "row": 6,
+      "column": 10,
+      "name": "canopy_inner_bl_10",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "inner_bl",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d67058cbe966",
+        "right": "3f4862d048b6",
+        "top": "bb802d4ec677",
+        "bottom": "4112ec2d37b8"
+      }
+    },
+    {
+      "id": 107,
+      "row": 6,
+      "column": 11,
+      "name": "canopy_inner_br_11",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "inner_br",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "d67058cbe966",
+        "top": "bb802d4ec677",
+        "bottom": "267a7f284f97"
+      }
+    },
+    {
+      "id": 108,
+      "row": 6,
+      "column": 12,
+      "name": "canopy_left_12",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "left",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "3f4862d048b6",
+        "top": "4112ec2d37b8",
+        "bottom": "4112ec2d37b8"
+      }
+    },
+    {
+      "id": 109,
+      "row": 6,
+      "column": 13,
+      "name": "canopy_right_13",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "right",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "3f4862d048b6",
+        "right": "38723a2e5e8a",
+        "top": "267a7f284f97",
+        "bottom": "267a7f284f97"
+      }
+    },
+    {
+      "id": 110,
+      "row": 6,
+      "column": 14,
+      "name": "canopy_top_14",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "1514d39f2353",
+        "right": "1514d39f2353",
+        "top": "38723a2e5e8a",
+        "bottom": "bb802d4ec677"
+      }
+    },
+    {
+      "id": 111,
+      "row": 6,
+      "column": 15,
+      "name": "canopy_bottom_15",
+      "category": "canopy",
+      "family": "canopy",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "d67058cbe966",
+        "right": "d67058cbe966",
+        "top": "bb802d4ec677",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 112,
+      "row": 7,
+      "column": 0,
+      "name": "mango_cluster_2_ripe",
+      "category": "fruit_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 113,
+      "row": 7,
+      "column": 1,
+      "name": "mango_cluster_3_ripe",
+      "category": "fruit_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 114,
+      "row": 7,
+      "column": 2,
+      "name": "mango_cluster_4_ripe",
+      "category": "fruit_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 115,
+      "row": 7,
+      "column": 3,
+      "name": "mango_cluster_3_green",
+      "category": "fruit_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 116,
+      "row": 7,
+      "column": 4,
+      "name": "vine_top_0",
+      "category": "vine",
+      "family": "vine",
+      "part": "top",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "f6305fd5fc33"
+      }
+    },
+    {
+      "id": 117,
+      "row": 7,
+      "column": 5,
+      "name": "vine_middle_1",
+      "category": "vine",
+      "family": "vine",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "f6305fd5fc33",
+        "bottom": "f6305fd5fc33"
+      }
+    },
+    {
+      "id": 118,
+      "row": 7,
+      "column": 6,
+      "name": "vine_middle_2",
+      "category": "vine",
+      "family": "vine",
+      "part": "middle",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "f6305fd5fc33",
+        "bottom": "f6305fd5fc33"
+      }
+    },
+    {
+      "id": 119,
+      "row": 7,
+      "column": 7,
+      "name": "vine_bottom_3",
+      "category": "vine",
+      "family": "vine",
+      "part": "bottom",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "f6305fd5fc33",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 120,
+      "row": 7,
+      "column": 8,
+      "name": "curling_liana",
+      "category": "vine_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 121,
+      "row": 7,
+      "column": 9,
+      "name": "epiphyte_bromeliad",
+      "category": "plant_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 122,
+      "row": 7,
+      "column": 10,
+      "name": "epiphyte_fern",
+      "category": "plant_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 123,
+      "row": 7,
+      "column": 11,
+      "name": "epiphyte_bromeliad_alt",
+      "category": "plant_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 124,
+      "row": 7,
+      "column": 12,
+      "name": "mango_leaf_twig_left",
+      "category": "foliage_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 125,
+      "row": 7,
+      "column": 13,
+      "name": "mango_leaf_twig_right",
+      "category": "foliage_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "38723a2e5e8a",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    },
+    {
+      "id": 126,
+      "row": 7,
+      "column": 14,
+      "name": "branch_moss_patch",
+      "category": "plant_overlay",
+      "collision": null,
+      "edgeProfiles": {
+        "left": "38723a2e5e8a",
+        "right": "6c182a96f090",
+        "top": "38723a2e5e8a",
+        "bottom": "38723a2e5e8a"
+      }
+    }
+  ],
+  "unusedCells": [
+    79,
+    127
+  ]
+}
