@@ -57,13 +57,16 @@ export const PLAYER = {
   bodyOffsetY: 86,
 };
 
-export const OBSTACLE = {
-  /** Applied to the native 46x44 (rock) / 64x34 (log) placeholder art so
-   * obstacles read as solid, clearly-visible ground hazards next to the
-   * corgi rather than pebble-sized clutter. Comfortably under the jump
-   * apex height (~138px, see utils/jumpMath) so every obstacle stays
+export const TERRAIN = {
+  /** Applied to the ground tiles, obstacles and decorations, which all
+   * come from the same 32x32 tileset grid — one scale keeps that world
+   * visually consistent (no mismatched "zoom level" between a tile-sized
+   * obstacle and the ground it sits on). Native size (1x) read as too
+   * small/subtle next to the corgi (~154px tall); the obstacle collision
+   * bounds stay comfortably under the jump apex height (~138px, see
+   * utils/jumpMath) even at this larger scale, so every obstacle stays
    * clearable. */
-  scale: 2.0,
+  scale: 1.75,
 };
 
 export const SCROLL = {

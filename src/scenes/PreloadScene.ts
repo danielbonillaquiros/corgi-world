@@ -4,10 +4,14 @@ import {
   AUDIO_PATHS,
   CORGI_SHEET,
   MANGO_SHEET,
+  TERRAIN_SHEET,
+  TERRAIN_INDEX_KEY,
+  TERRAIN_INDEX_PATH,
   IMAGE_KEYS,
   AUDIO_KEYS,
 } from '@/config/AssetConfig';
 import { generatePlaceholderTextures } from '@/utils/textures';
+import { buildGroundTexture } from '@/utils/groundTexture';
 
 /**
  * Loads real art assets (with graceful tolerance for the audio files,
@@ -40,6 +44,11 @@ export class PreloadScene extends Phaser.Scene {
       frameWidth: MANGO_SHEET.frameWidth,
       frameHeight: MANGO_SHEET.frameHeight,
     });
+    this.load.spritesheet(IMAGE_KEYS.terrainTileset, ASSET_PATHS.terrainTileset, {
+      frameWidth: TERRAIN_SHEET.frameWidth,
+      frameHeight: TERRAIN_SHEET.frameHeight,
+    });
+    this.load.json(TERRAIN_INDEX_KEY, TERRAIN_INDEX_PATH);
 
     // Only queue audio confirmed present by BootScene's probe — AudioSystem
     // falls back to synthesized tones for any key that isn't loaded here.
@@ -55,6 +64,7 @@ export class PreloadScene extends Phaser.Scene {
 
   create(): void {
     generatePlaceholderTextures(this);
+    buildGroundTexture(this);
     this.scene.start('Menu');
   }
 

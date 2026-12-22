@@ -56,15 +56,19 @@ export class AudioSystem {
   }
 
   startMusic(): void {
-    if (this.music?.isPlaying) return;
     if (!this.scene.cache.audio.exists(AUDIO_KEYS.music)) return;
+    // The sound manager is shared game-wide, not per-scene, so a fresh
+    // AudioSystem on every GameScene restart has no memory of a previous
+    // instance's music — stop any stray copies of this key before adding
+    // a new one, or restarts stack multiple overlapping tracks.
+    this.scene.sound.removeByKey(AUDIO_KEYS.music);
     this.music = this.scene.sound.add(AUDIO_KEYS.music, { loop: true, volume: 0.35 });
     this.music.play();
   }
 
   startAmbient(): void {
-    if (this.ambient?.isPlaying) return;
     if (!this.scene.cache.audio.exists(AUDIO_KEYS.ambient)) return;
+    this.scene.sound.removeByKey(AUDIO_KEYS.ambient);
     this.ambient = this.scene.sound.add(AUDIO_KEYS.ambient, { loop: true, volume: 0.25 });
     this.ambient.play();
   }

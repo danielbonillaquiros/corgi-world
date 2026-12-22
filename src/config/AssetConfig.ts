@@ -31,12 +31,9 @@ export const IMAGE_KEYS = {
   foregroundVegetation: 'bg-foreground-vegetation',
   groundTile: 'ground-tile',
   mango: 'mango-collectible',
-  obstacleRock: 'obstacle-rock',
-  obstacleLog: 'obstacle-log',
+  terrainTileset: 'terrain-tileset',
   particleSpark: 'fx-spark',
   particleDust: 'fx-dust',
-  decorPebble: 'decor-pebble',
-  decorTuft: 'decor-tuft',
 } as const;
 
 export const ASSET_PATHS = {
@@ -45,6 +42,22 @@ export const ASSET_PATHS = {
   middleForest: 'assets/backgrounds/seamless-mango-forest-pixel-art-layer.png',
   foregroundVegetation: 'assets/backgrounds/tropical-mango-undergrowth-pixel-strip.png',
   mango: 'assets/collectibles/mango-sprite-sheet.png',
+  terrainTileset: 'assets/terrain/mango-forest-tileset.png',
+};
+
+/** The terrain tileset's tile index (names, grid position, per-tile
+ * collision bounds) ships as a sidecar JSON next to the image — loaded via
+ * Phaser's JSON loader and read at runtime by systems/TerrainIndex.ts
+ * rather than hand-copied here, so the data can't drift out of sync with
+ * the actual asset. */
+export const TERRAIN_INDEX_KEY = 'terrain-index';
+export const TERRAIN_INDEX_PATH = 'assets/terrain/mango-forest-tile-index.json';
+
+export const TERRAIN_SHEET = {
+  frameWidth: 32,
+  frameHeight: 32,
+  columns: 16,
+  rows: 8,
 };
 
 export const AUDIO_KEYS = {

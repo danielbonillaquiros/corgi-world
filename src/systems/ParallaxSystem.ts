@@ -1,6 +1,6 @@
 import type Phaser from 'phaser';
 import { IMAGE_KEYS } from '@/config/AssetConfig';
-import { PARALLAX } from '@/config/GameConfig';
+import { PARALLAX, TERRAIN } from '@/config/GameConfig';
 
 type AnchorMode = 'bottom' | 'top-fill';
 
@@ -173,7 +173,10 @@ export class ParallaxSystem {
         depth: -35,
         anchor: 'top-fill',
         anchorOffset: 4,
-        pixelScaleX: 2,
+        // Same scale as obstacles/decorations so the tile-based world
+        // reads as one consistent "zoom level" rather than a chunky
+        // ground under more finely-detailed props.
+        pixelScaleX: TERRAIN.scale,
       }),
     ];
   }

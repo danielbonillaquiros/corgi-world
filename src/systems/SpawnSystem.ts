@@ -1,10 +1,15 @@
 import type Phaser from 'phaser';
 import { Mango } from '@/entities/Mango';
-import { Obstacle, type ObstacleVariant } from '@/entities/Obstacle';
+import { Obstacle } from '@/entities/Obstacle';
 import { Decoration } from '@/entities/Decoration';
 import { IMAGE_KEYS } from '@/config/AssetConfig';
-import { DIFFICULTY, FORMATIONS, SPAWN } from '@/config/GameConfig';
+import { DIFFICULTY, FORMATIONS, SPAWN, TERRAIN } from '@/config/GameConfig';
 import { computeJumpProfile } from '@/utils/jumpMath';
+import {
+  getObstacleTileNames,
+  getDecorationTileNames,
+  getTerrainTile,
+} from '@/systems/TerrainIndex';
 import type { Rng } from '@/utils/rng';
 import type { DifficultyTier } from '@/types';
 import {
@@ -17,8 +22,7 @@ import {
 } from '@/systems/formations';
 
 const RECYCLE_MARGIN = 160;
-const DECOR_TEXTURES = [IMAGE_KEYS.decorPebble, IMAGE_KEYS.decorTuft];
-const OBSTACLE_VARIANTS: ObstacleVariant[] = ['rock', 'log'];
+const OBSTACLE_VARIANTS = getObstacleTileNames();
 
 function obtain<T extends { isActive: boolean }>(pool: T[], create: () => T): T {
   for (const item of pool) {
@@ -52,10 +56,12 @@ export class SpawnSystem {
   private decorations: Decoration[] = [];
 
   private spawnCursorWorld = 0;
+  private decorationNames: string[] = [];
 
   constructor(scene: Phaser.Scene, rng: Rng) {
     this.scene = scene;
     this.rng = rng;
+    this.decorationNames = getDecorationTileNames(scene);
   }
 
   /** @param playerScreenX Corgi's fixed on-screen x — the grace runway is
@@ -235,10 +241,16 @@ export class SpawnSystem {
     const count = this.rng.int(1, 3);
     let cursor = screenX;
     for (let i = 0; i < count; i++) {
-      const texture = this.rng.pick(DECOR_TEXTURES);
-      const scale = this.rng.float(FORMATIONS.decorationScaleMin, FORMATIONS.decorationScaleMax);
-      const decoration = obtain(this.decorations, () => new Decoration(this.scene, 0, 0, texture));
-      decoration.activate(cursor, this.groundY, texture, scale);
+      const name = this.rng.pick(this.decorationNames);
+      const tile = getTerrainTile(this.scene, name);
+      const scale =
+        TERRAIN.scale *
+        this.rng.float(FORMATIONS.decorationScaleMin, FORMATIONS.decorationScaleMax);
+      const decoration = obtain(
+        this.decorations,
+        () => new Decoration(this.scene, 0, 0, IMAGE_KEYS.terrainTileset, tile.id),
+      );
+      decoration.activate(cursor, this.groundY, IMAGE_KEYS.terrainTileset, tile.id, scale);
       cursor += this.rng.int(40, 70);
     }
     return cursor - screenX;
